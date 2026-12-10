@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+ <linearGradient id="green" x1="0" x2="1"><stop stop-color="#d9f4df"/><stop offset="1" stop-color="#a8e6b5"/></linearGradient>
+ <linearGradient id="orange" x1="0" x2="1"><stop stop-color="#fff0c2"/><stop offset="1" stop-color="#ffd28b"/></linearGradient>
+ <style>
+ .title{font: bold 27px Arial;fill:#172554}.head{font:bold 23px Arial;fill:#1e3a8a}.label{font:20px Arial;fill:#172033}.small{font:16px Arial;fill:#334155}.box{stroke:#64748b;stroke-width:2;rx:15}.arrow{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}.panel{fill:#fbfdff;stroke:#94a3b8;stroke-width:2;rx:20}
+ </style>
+</defs>
+<rect width="1400" height="900" fill="#fff"/>
+<text x="700" y="48" text-anchor="middle" class="title">CLIP-ReID: Vision-Language Learning for Vehicle Re-Identification</text>
+<path d="M700 80 V850 M35 465 H1365" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="8 7"/>
+<!-- CLIP -->
+<rect x="35" y="85" width="640" height="350" class="panel"/>
+<text x="355" y="125" text-anchor="middle" class="head">(a) CLIP: Image–Text Contrastive Learning</text>
+<rect x="75" y="165" width="220" height="72" fill="url(#orange)" class="box"/><text x="185" y="194" text-anchor="middle" class="label">Text prompt</text><text x="185" y="220" text-anchor="middle" class="small">“A photo of a vehicle”</text>
+<rect x="75" y="285" width="220" height="72" fill="url(#green)" class="box"/><text x="185" y="315" text-anchor="middle" class="label">Vehicle images</text><text x="185" y="340" text-anchor="middle" class="small">Image batch</text>
+<path d="M295 201 H360 M295 321 H360" class="arrow"/>
+<rect x="365" y="165" width="145" height="72" fill="#ffdfaa" class="box"/><text x="437" y="207" text-anchor="middle" class="label">Text encoder</text>
+<rect x="365" y="285" width="145" height="72" fill="#c9f0d1" class="box"/><text x="437" y="327" text-anchor="middle" class="label">Image encoder</text>
+<path d="M510 201 H545 V250 H565 M510 321 H545 V270 H565" class="arrow"/>
+<rect x="570" y="220" width="80" height="80" fill="#dbeafe" class="box"/><text x="610" y="251" text-anchor="middle" class="small">Similarity</text><text x="610" y="273" text-anchor="middle" class="small">matrix</text>
+<text x="355" y="400" text-anchor="middle" class="small">Contrastive objective aligns matching image and text features</text>
+<!-- Stage1 -->
+<rect x="725" y="85" width="640" height="350" class="panel"/>
+<text x="1045" y="125" text-anchor="middle" class="head">(b) Stage 1: Learnable Text Prompt</text>
+<rect x="770" y="165" width="280" height="72" fill="url(#orange)" class="box"/><text x="910" y="194" text-anchor="middle" class="label">“A photo of a [X] vehicle”</text><text x="910" y="220" text-anchor="middle" class="small">Learnable context tokens</text>
+<rect x="770" y="285" width="280" height="72" fill="url(#green)" class="box"/><text x="910" y="327" text-anchor="middle" class="label">Vehicle image batch</text>
+<path d="M1050 201 H1100 M1050 321 H1100" class="arrow"/>
+<rect x="1105" y="165" width="210" height="72" fill="#ffdfaa" class="box"/><text x="1210" y="207" text-anchor="middle" class="label">Frozen text encoder</text>
+<rect x="1105" y="285" width="210" height="72" fill="#c9f0d1" class="box"/><text x="1210" y="327" text-anchor="middle" class="label">Image encoder</text>
+<text x="1045" y="400" text-anchor="middle" class="small">Prompt context is optimized using image–text matching</text>
+<!-- CoOp -->
+<rect x="35" y="495" width="640" height="350" class="panel"/>
+<text x="355" y="535" text-anchor="middle" class="head">(c) CoOp: Learnable Class Prompt</text>
+<rect x="75" y="575" width="245" height="72" fill="url(#orange)" class="box"/><text x="197" y="604" text-anchor="middle" class="label">[V₁] [V₂] … [Vₖ]</text><text x="197" y="630" text-anchor="middle" class="small">Learnable prompt + class</text>
+<rect x="75" y="695" width="245" height="72" fill="url(#green)" class="box"/><text x="197" y="737" text-anchor="middle" class="label">Vehicle images</text>
+<path d="M320 611 H365 M320 731 H365" class="arrow"/>
+<rect x="370" y="575" width="145" height="72" fill="#ffdfaa" class="box"/><text x="442" y="617" text-anchor="middle" class="label">Text encoder</text>
+<rect x="370" y="695" width="145" height="72" fill="#c9f0d1" class="box"/><text x="442" y="737" text-anchor="middle" class="label">Image encoder</text>
+<path d="M515 611 H555 V660 H570 M515 731 H555 V680 H570" class="arrow"/>
+<rect x="575" y="630" width="75" height="80" fill="#dbeafe" class="box"/><text x="612" y="660" text-anchor="middle" class="small">Class</text><text x="612" y="682" text-anchor="middle" class="small">loss</text>
+<text x="355" y="815" text-anchor="middle" class="small">Prompt learning adapts text representations to the task</text>
+<!-- CLIP ReID -->
+<rect x="725" y="495" width="640" height="350" class="panel"/>
+<text x="1045" y="535" text-anchor="middle" class="head">(d) CLIP-ReID: Vehicle Identity Learning</text>
+<rect x="770" y="575" width="255" height="72" fill="#e0e7ff" class="box"/><text x="897" y="604" text-anchor="middle" class="label">Vehicle identity prompt</text><text x="897" y="630" text-anchor="middle" class="small">Text representation</text>
+<rect x="770" y="695" width="255" height="72" fill="url(#green)" class="box"/><text x="897" y="737" text-anchor="middle" class="label">Vehicle image</text>
+<path d="M1025 611 H1070 M1025 731 H1070" class="arrow"/>
+<rect x="1075" y="575" width="230" height="72" fill="#ffdfaa" class="box"/><text x="1190" y="617" text-anchor="middle" class="label">Text encoder</text>
+<rect x="1075" y="695" width="230" height="72" fill="#c9f0d1" class="box"/><text x="1190" y="737" text-anchor="middle" class="label">Image encoder</text>
+<text x="1045" y="815" text-anchor="middle" class="small">Identity + triplet + image-to-text objectives support retrieval</text>
+</svg>
