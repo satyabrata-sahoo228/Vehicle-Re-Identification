@@ -1,4 +1,4 @@
-# Vehicle Re-Identification with CLIP-ReID
+﻿# Vehicle Re-Identification with CLIP-ReID
 
 A deep-learning project for **vehicle image re-identification (Vehicle Re-ID)** using a CLIP-based vision-language representation. Given a query vehicle image, the inference service extracts its visual feature and ranks gallery images by feature distance to retrieve visually similar vehicle observations.
 
@@ -39,8 +39,8 @@ The framework is based on the CLIP-ReID research approach. It uses image and tex
 
 The diagram below illustrates the CLIP, prompt-learning (CoOp), and CLIP-ReID stages. It is a conceptual overview of the method, not a runtime screenshot.
 
-<!-- Architecture diagram stored in the repository at docs/clip-reid-framework.svg. -->
-![CLIP-ReID framework: CLIP, CoOp and CLIP-ReID](docs/clip-reid-framework.svg)
+<!-- Architecture diagram stored in the repository at docs/clip-reid-framework.webp. -->
+![CLIP-ReID framework: CLIP, CoOp and CLIP-ReID](docs/clip-reid-framework.webp)
 
 ## Features
 
@@ -58,29 +58,29 @@ The implementation is currently stored inside the `CLIP-ReID-master/` directory:
 
 ```text
 Vehicle-re-identification/
-├── README.md
-└── CLIP-ReID-master/
-    ├── config/                 # Configuration utilities
-    ├── configs/
-    │   ├── veri/               # VeRi experiment configurations
-    │   ├── VehicleID/          # VehicleID configurations
-    │   └── person/              # Person Re-ID configurations
-    ├── datasets/               # Dataset loaders (prepare locally)
-    ├── loss/                   # Re-identification loss functions
-    ├── model/                  # CLIP and Re-ID model implementations
-    ├── processor/              # Training and evaluation procedures
-    ├── solver/                 # Optimizers and learning-rate schedules
-    ├── utils/                  # Logging, metrics and utilities
-    ├── Vehicle_Analysis/       # Vehicle description / analysis assets
-    ├── ui/                     # HTML, CSS and JavaScript interface
-    ├── outputs/                # Experiment logs and output directory
-    ├── train.py
-    ├── train_clipreid.py
-    ├── test.py
-    ├── test_clipreid.py
-    ├── reid_api.py
-    ├── analysis_api.py
-    └── run_ui.py
+â”œâ”€â”€ README.md
+â””â”€â”€ CLIP-ReID-master/
+    â”œâ”€â”€ config/                 # Configuration utilities
+    â”œâ”€â”€ configs/
+    â”‚   â”œâ”€â”€ veri/               # VeRi experiment configurations
+    â”‚   â”œâ”€â”€ VehicleID/          # VehicleID configurations
+    â”‚   â””â”€â”€ person/              # Person Re-ID configurations
+    â”œâ”€â”€ datasets/               # Dataset loaders (prepare locally)
+    â”œâ”€â”€ loss/                   # Re-identification loss functions
+    â”œâ”€â”€ model/                  # CLIP and Re-ID model implementations
+    â”œâ”€â”€ processor/              # Training and evaluation procedures
+    â”œâ”€â”€ solver/                 # Optimizers and learning-rate schedules
+    â”œâ”€â”€ utils/                  # Logging, metrics and utilities
+    â”œâ”€â”€ Vehicle_Analysis/       # Vehicle description / analysis assets
+    â”œâ”€â”€ ui/                     # HTML, CSS and JavaScript interface
+    â”œâ”€â”€ outputs/                # Experiment logs and output directory
+    â”œâ”€â”€ train.py
+    â”œâ”€â”€ train_clipreid.py
+    â”œâ”€â”€ test.py
+    â”œâ”€â”€ test_clipreid.py
+    â”œâ”€â”€ reid_api.py
+    â”œâ”€â”€ analysis_api.py
+    â””â”€â”€ run_ui.py
 ```
 
 ## Requirements
@@ -185,7 +185,7 @@ The launcher binds to localhost by default. This is a local development setup, n
 | GET | `/analysis/tables` | Inspect loaded CSV/Excel table information |
 | GET | `/analysis/rescan` | Rescan analysis folders |
 
-For `POST /predict`, send a multipart form request with an image field named `image`. An optional `top_k` form field controls the number of returned matches (bounded by the API to 1–50).
+For `POST /predict`, send a multipart form request with an image field named `image`. An optional `top_k` form field controls the number of returned matches (bounded by the API to 1â€“50).
 
 ## Analysis API
 
@@ -202,7 +202,7 @@ The primary checked-in VeRi configuration is:
 Notable settings include:
 
 - Model: `ViT-B-16`
-- Input size: `256 × 256`
+- Input size: `256 Ã— 256`
 - Dataset name: `veri`
 - Training: two-stage procedure
 - Loss configuration: identity, triplet, and image-to-text weights
@@ -249,3 +249,4 @@ If you use the original CLIP-ReID method in academic work, cite the paper:
 ---
 
 **Maintainer:** [satyabrata-sahoo228](https://github.com/satyabrata-sahoo228)
+
