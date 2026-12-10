@@ -1,0 +1,17 @@
+{
+    "image": "0096_c005_00030530_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "ambulance",
+        "primary_color": "black",
+        "visible_features": [
+            "ambulance cross on roof",
+            "medical equipment on back"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

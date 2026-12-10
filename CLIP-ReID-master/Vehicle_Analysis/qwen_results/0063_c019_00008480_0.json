@@ -1,0 +1,18 @@
+{
+    "image": "0063_c019_00008480_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "black",
+        "visible_features": [
+            "rear lights",
+            "license plate",
+            "rear bumper"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

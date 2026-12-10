@@ -1,0 +1,15 @@
+{
+    "image": "0002_c004_00084270_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "yellow",
+        "visible_features": [
+            "headlights",
+            "side mirrors"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

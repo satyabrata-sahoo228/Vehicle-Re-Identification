@@ -1,0 +1,16 @@
+{
+    "image": "0102_c015_00005535_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "black",
+        "visible_features": [
+            "bed cover",
+            "tire type: steel",
+            "license plate"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

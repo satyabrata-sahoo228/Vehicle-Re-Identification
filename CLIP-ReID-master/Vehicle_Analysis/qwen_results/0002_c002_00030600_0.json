@@ -1,0 +1,21 @@
+{
+    "image": "0002_c002_00030600_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "yellow",
+        "visible_features": [
+            "rear lights",
+            "rear bumper",
+            "side mirrors",
+            "rear window",
+            "rear door handle",
+            "rear license plate"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "moderate",
+        "uncertainties": [
+            "uncertain observation of the front side"
+        ]
+    }
+}

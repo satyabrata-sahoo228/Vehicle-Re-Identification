@@ -1,0 +1,17 @@
+{
+    "image": "0030_c009_00049850_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "taxi",
+        "primary_color": "red",
+        "visible_features": [
+            "taxi sign",
+            "number plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

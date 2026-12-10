@@ -1,0 +1,18 @@
+{
+    "image": "0061_c003_00083790_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "white",
+        "visible_features": [
+            "license plate",
+            "red lights",
+            "shell logo"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

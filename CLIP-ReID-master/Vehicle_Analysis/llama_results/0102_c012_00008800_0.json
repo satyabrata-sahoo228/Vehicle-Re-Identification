@@ -1,0 +1,15 @@
+{
+    "image": "0102_c012_00008800_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "black",
+        "visible_features": [
+            "tow hitch",
+            "bed cover"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "image": "0065_c008_00059875_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "public transportation",
+        "primary_color": "green",
+        "visible_features": [
+            "front windshield",
+            "front bumper",
+            "license plate",
+            "advertising banner"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

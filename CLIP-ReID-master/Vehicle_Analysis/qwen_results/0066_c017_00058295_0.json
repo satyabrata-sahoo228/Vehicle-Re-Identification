@@ -1,0 +1,17 @@
+{
+    "image": "0066_c017_00058295_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "taxi",
+        "primary_color": "green",
+        "visible_features": [
+            "taxi sign",
+            "wheels"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

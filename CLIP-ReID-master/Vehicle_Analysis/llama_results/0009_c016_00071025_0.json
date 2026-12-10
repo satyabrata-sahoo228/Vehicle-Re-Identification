@@ -1,0 +1,18 @@
+{
+    "image": "0009_c016_00071025_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "dark gray",
+        "visible_features": [
+            "front grille",
+            "headlights",
+            "fog lights",
+            "roof rails",
+            "rear spoiler"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

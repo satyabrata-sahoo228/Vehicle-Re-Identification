@@ -1,0 +1,17 @@
+{
+    "image": "0030_c008_00049745_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "red",
+        "visible_features": [
+            "tinted windows",
+            "front grille"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

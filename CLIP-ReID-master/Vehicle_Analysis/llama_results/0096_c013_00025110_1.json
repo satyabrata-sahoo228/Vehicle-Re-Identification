@@ -1,0 +1,17 @@
+{
+    "image": "0096_c013_00025110_1.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "black",
+        "visible_features": [
+            "front grille",
+            "headlights",
+            "side mirrors",
+            "rear window"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

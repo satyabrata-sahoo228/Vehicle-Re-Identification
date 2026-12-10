@@ -1,0 +1,17 @@
+{
+    "image": "0061_c010_00080115_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "utility vehicle",
+        "primary_color": "white",
+        "visible_features": [
+            "police markings",
+            "open cargo bed"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the driver's face"
+        ]
+    }
+}

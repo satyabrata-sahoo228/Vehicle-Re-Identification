@@ -1,0 +1,16 @@
+{
+    "image": "0066_c017_00058295_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "front windshield",
+            "side windows",
+            "front bumper"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

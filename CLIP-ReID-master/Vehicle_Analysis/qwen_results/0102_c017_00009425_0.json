@@ -1,0 +1,17 @@
+{
+    "image": "0102_c017_00009425_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "gray",
+        "visible_features": [
+            "open cargo bed",
+            "red and white advertisement on the back"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

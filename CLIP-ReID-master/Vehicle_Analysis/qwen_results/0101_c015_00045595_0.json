@@ -1,0 +1,17 @@
+{
+    "image": "0101_c015_00045595_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "gray",
+        "visible_features": [
+            "roof rack",
+            "side mirrors"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "image": "0063_c001_00009575_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "gray",
+        "visible_features": [
+            "front headlights",
+            "grille",
+            "wipers",
+            "windshield",
+            "license plate",
+            "side mirrors"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the driver's face"
+        ]
+    }
+}

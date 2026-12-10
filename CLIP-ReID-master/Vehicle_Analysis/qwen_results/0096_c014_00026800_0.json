@@ -1,0 +1,18 @@
+{
+    "image": "0096_c014_00026800_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "black",
+        "visible_features": [
+            "ladder on roof",
+            "cargo in back",
+            "red taillights"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

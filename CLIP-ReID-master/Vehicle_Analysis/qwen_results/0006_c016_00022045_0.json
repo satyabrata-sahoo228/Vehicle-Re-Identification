@@ -1,0 +1,19 @@
+{
+    "image": "0006_c016_00022045_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sports car",
+        "primary_color": "orange",
+        "visible_features": [
+            "hood",
+            "rear window",
+            "side mirrors",
+            "tire"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

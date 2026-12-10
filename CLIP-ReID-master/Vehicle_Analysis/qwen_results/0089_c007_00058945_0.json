@@ -1,0 +1,18 @@
+{
+    "image": "0089_c007_00058945_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "blue",
+        "visible_features": [
+            "open bed",
+            "driver visible",
+            "side mirrors"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

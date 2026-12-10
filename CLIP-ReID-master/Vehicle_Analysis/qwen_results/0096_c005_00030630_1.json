@@ -1,0 +1,20 @@
+{
+    "image": "0096_c005_00030630_1.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "gray",
+        "visible_features": [
+            "hood",
+            "front bumper",
+            "headlights",
+            "side mirrors",
+            "windows"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

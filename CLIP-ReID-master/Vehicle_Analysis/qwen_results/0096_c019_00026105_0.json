@@ -1,0 +1,19 @@
+{
+    "image": "0096_c019_00026105_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "silver",
+        "visible_features": [
+            "hood",
+            "front bumper",
+            "side mirrors",
+            "tire"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

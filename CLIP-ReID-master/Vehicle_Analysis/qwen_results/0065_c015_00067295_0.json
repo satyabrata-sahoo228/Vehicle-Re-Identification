@@ -1,0 +1,19 @@
+{
+    "image": "0065_c015_00067295_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "public transport vehicle",
+        "primary_color": "green",
+        "visible_features": [
+            "license plate",
+            "front windshield",
+            "side mirrors",
+            "roof lights"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

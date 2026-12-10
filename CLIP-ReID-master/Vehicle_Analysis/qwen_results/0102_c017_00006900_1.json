@@ -1,0 +1,19 @@
+{
+    "image": "0102_c017_00006900_1.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "black",
+        "visible_features": [
+            "hood",
+            "front bumper",
+            "side mirrors",
+            "windows"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

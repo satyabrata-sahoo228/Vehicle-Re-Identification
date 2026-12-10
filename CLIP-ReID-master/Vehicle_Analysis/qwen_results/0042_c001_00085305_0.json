@@ -1,0 +1,20 @@
+{
+    "image": "0042_c001_00085305_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "blue",
+        "visible_features": [
+            "front windshield",
+            "side mirrors",
+            "hood",
+            "rearview mirror",
+            "headlights"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

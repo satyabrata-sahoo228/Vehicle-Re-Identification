@@ -1,0 +1,15 @@
+{
+    "image": "0086_c014_00081920_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "white",
+        "visible_features": [
+            "bed cover",
+            "tinted windows"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

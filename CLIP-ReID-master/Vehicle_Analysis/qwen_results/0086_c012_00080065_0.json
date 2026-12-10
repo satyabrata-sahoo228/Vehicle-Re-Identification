@@ -1,0 +1,19 @@
+{
+    "image": "0086_c012_00080065_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "silver",
+        "visible_features": [
+            "number plate",
+            "cargo bed",
+            "side mirrors",
+            "hood logo"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

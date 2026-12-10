@@ -1,0 +1,17 @@
+{
+    "image": "0102_c012_00008775_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "black",
+        "visible_features": [
+            "open cargo bed",
+            "tire visible on the rear side"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

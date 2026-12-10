@@ -1,0 +1,19 @@
+{
+    "image": "0066_c019_00058105_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "bus number",
+            "route information",
+            "company logo",
+            "bus model"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

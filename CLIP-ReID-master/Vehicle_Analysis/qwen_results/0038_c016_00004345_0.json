@@ -1,0 +1,19 @@
+{
+    "image": "0038_c016_00004345_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "red",
+        "visible_features": [
+            "headlights",
+            "windshield",
+            "license plate",
+            "sticker"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

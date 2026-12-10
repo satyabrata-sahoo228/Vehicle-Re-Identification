@@ -1,0 +1,21 @@
+{
+    "image": "0061_c010_00080110_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "white",
+        "visible_features": [
+            "bed",
+            "four doors",
+            "front grille",
+            "front bumper",
+            "rear bumper",
+            "tires",
+            "side mirrors",
+            "rear window"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "image": "0101_c017_00044770_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "ambulance",
+        "primary_color": "white",
+        "visible_features": [
+            "ambulance cross symbol",
+            "emergency lights"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

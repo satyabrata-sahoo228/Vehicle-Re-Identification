@@ -1,0 +1,1 @@
+This is an image of vehicleID 403 in cameraID c017 of colorID yellow and typeID truck.

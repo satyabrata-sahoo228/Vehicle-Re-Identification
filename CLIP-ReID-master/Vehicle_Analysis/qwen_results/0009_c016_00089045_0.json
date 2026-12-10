@@ -1,0 +1,20 @@
+{
+    "image": "0009_c016_00089045_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "dark blue",
+        "visible_features": [
+            "tire",
+            "roof rack",
+            "rear window",
+            "license plate",
+            "side mirrors"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "moderate",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

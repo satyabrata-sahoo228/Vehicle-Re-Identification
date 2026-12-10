@@ -1,0 +1,21 @@
+{
+    "image": "0074_c006_00001095_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "silver",
+        "visible_features": [
+            "hood",
+            "grille",
+            "headlights",
+            "license plate",
+            "side mirrors",
+            "roof rack"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

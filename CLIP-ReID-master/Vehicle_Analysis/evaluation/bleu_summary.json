@@ -1,0 +1,10 @@
+{
+    "matched_images": 1000,
+    "method": "Per-image sentence BLEU; average of Qwen-as-hypothesis and Llama-as-hypothesis directions; NLTK method1 smoothing",
+    "average_bleu_scores": {
+        "BLEU_1": 0.6475149635860921,
+        "BLEU_2": 0.5670516303505891,
+        "BLEU_3": 0.49265220171015855,
+        "BLEU_4": 0.4346735365208043
+    }
+}

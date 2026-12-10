@@ -1,0 +1,17 @@
+{
+    "image": "0027_c017_00012195_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "red",
+        "visible_features": [
+            "taxi sign",
+            "license plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

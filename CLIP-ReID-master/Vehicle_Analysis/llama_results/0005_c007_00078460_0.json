@@ -1,0 +1,15 @@
+{
+    "image": "0005_c007_00078460_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "orange",
+        "visible_features": [
+            "side mirrors",
+            "front license plate"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

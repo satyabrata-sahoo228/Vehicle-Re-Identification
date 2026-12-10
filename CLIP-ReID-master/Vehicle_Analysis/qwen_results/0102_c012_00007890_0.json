@@ -1,0 +1,20 @@
+{
+    "image": "0102_c012_00007890_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "black",
+        "visible_features": [
+            "hood",
+            "front windshield",
+            "side mirrors",
+            "tire",
+            "hood ornament"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

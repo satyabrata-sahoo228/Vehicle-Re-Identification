@@ -1,0 +1,1 @@
+This is an image of vehicleID 154 in cameraID c019 of colorID red and typeID truck.

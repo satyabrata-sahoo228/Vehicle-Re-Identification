@@ -1,0 +1,16 @@
+{
+    "image": "0065_c006_00061375_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "windows",
+            "rear wheels",
+            "license plate"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

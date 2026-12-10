@@ -1,0 +1,19 @@
+{
+    "image": "0006_c015_00022385_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact SUV",
+        "primary_color": "orange",
+        "visible_features": [
+            "front grille",
+            "headlights",
+            "rear bumper",
+            "side mirrors"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

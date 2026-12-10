@@ -1,0 +1,15 @@
+{
+    "image": "0038_c003_00008510_1.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "taxi",
+        "primary_color": "red",
+        "visible_features": [
+            "taxi light on top",
+            "taxi sign on side"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

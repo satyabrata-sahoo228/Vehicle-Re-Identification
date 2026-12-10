@@ -1,0 +1,17 @@
+{
+    "image": "0002_c008_00084510_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "yellow",
+        "visible_features": [
+            "rear lights",
+            "rear window"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

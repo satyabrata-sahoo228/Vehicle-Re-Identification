@@ -1,0 +1,20 @@
+{
+    "image": "0061_c003_00083780_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "white",
+        "visible_features": [
+            "red and white license plate",
+            "red and white roof lights",
+            "red and white side lights",
+            "red and white roof lights",
+            "red and white side lights"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

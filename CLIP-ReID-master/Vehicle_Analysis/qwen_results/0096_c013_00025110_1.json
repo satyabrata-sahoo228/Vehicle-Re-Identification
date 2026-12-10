@@ -1,0 +1,20 @@
+{
+    "image": "0096_c013_00025110_1.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "Sedan",
+        "primary_color": "Silver",
+        "visible_features": [
+            "Front grille",
+            "Headlights",
+            "Side mirrors",
+            "Rearview mirror",
+            "License plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

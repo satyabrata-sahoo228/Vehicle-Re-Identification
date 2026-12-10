@@ -1,0 +1,19 @@
+{
+    "image": "0009_c001_00067370_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "black",
+        "visible_features": [
+            "roof rack",
+            "side steps",
+            "rear lights",
+            "grille"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

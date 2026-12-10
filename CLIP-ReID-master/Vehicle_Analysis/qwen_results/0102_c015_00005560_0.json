@@ -1,0 +1,19 @@
+{
+    "image": "0102_c015_00005560_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "limousine",
+        "primary_color": "black",
+        "visible_features": [
+            "tall body",
+            "curved roof",
+            "open rear door",
+            "striped design"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

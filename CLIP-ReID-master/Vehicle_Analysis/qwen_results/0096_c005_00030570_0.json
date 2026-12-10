@@ -1,0 +1,18 @@
+{
+    "image": "0096_c005_00030570_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "gray",
+        "visible_features": [
+            "windows",
+            "doors",
+            "roof rack"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "moderate",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

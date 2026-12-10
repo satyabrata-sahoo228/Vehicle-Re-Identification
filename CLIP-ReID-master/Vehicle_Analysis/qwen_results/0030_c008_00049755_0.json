@@ -1,0 +1,19 @@
+{
+    "image": "0030_c008_00049755_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "red",
+        "visible_features": [
+            "headlights",
+            "license plate",
+            "tinted windows",
+            "sunroof"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

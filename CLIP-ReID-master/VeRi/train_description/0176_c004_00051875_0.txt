@@ -1,0 +1,1 @@
+This is an image of vehicleID 176 in cameraID c004 of colorID gray and typeID truck.

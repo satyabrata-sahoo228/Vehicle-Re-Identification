@@ -1,0 +1,21 @@
+{
+    "image": "0006_c016_00022025_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "orange",
+        "visible_features": [
+            "tall windows",
+            "silver roof rack",
+            "front grille",
+            "headlights",
+            "side mirrors",
+            "wheels"
+        ],
+        "viewpoint": "front-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the vehicle model"
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "image": "0014_c017_00040275_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "red",
+        "visible_features": [
+            "tall windows",
+            "curved roof",
+            "front grille",
+            "headlights",
+            "side mirrors",
+            "doors",
+            "windows"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the vehicle model"
+        ]
+    }
+}

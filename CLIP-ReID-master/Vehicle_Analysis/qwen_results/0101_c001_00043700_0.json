@@ -1,0 +1,19 @@
+{
+    "image": "0101_c001_00043700_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "tow truck",
+        "primary_color": "dark blue",
+        "visible_features": [
+            "front bumper",
+            "side mirrors",
+            "tow hooks",
+            "license plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

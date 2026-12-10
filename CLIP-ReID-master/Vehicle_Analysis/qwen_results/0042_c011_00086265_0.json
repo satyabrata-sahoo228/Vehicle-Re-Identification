@@ -1,0 +1,20 @@
+{
+    "image": "0042_c011_00086265_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "blue",
+        "visible_features": [
+            "front headlights",
+            "front bumper",
+            "side mirrors",
+            "windshield",
+            "windows"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "moderate",
+        "uncertainties": [
+            "uncertain observation of the driver's face"
+        ]
+    }
+}

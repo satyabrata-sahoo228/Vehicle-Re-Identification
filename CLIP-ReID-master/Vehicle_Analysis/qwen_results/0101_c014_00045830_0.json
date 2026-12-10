@@ -1,0 +1,19 @@
+{
+    "image": "0101_c014_00045830_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "silver",
+        "visible_features": [
+            "license plate",
+            "rear lights",
+            "side mirrors",
+            "bed cover"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

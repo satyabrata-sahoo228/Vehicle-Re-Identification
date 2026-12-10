@@ -1,0 +1,19 @@
+{
+    "image": "0038_c001_00001215_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "tow truck",
+        "primary_color": "red",
+        "visible_features": [
+            "tow hooks",
+            "tow trailer",
+            "emergency lights",
+            "sirens"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

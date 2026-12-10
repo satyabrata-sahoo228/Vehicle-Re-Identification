@@ -1,0 +1,19 @@
+{
+    "image": "0065_c009_00059990_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "front grille",
+            "headlights",
+            "windshield wipers",
+            "side mirrors",
+            "rearview mirrors",
+            "license plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

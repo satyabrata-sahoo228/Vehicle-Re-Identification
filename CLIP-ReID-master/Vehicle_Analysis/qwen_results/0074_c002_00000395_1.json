@@ -1,0 +1,22 @@
+{
+    "image": "0074_c002_00000395_1.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "truck",
+        "primary_color": "gray",
+        "visible_features": [
+            "tire",
+            "license plate",
+            "hood",
+            "rearview mirror",
+            "side mirror",
+            "bed",
+            "tailgate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

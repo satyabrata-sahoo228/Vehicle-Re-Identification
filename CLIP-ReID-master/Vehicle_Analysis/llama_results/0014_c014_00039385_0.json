@@ -1,0 +1,20 @@
+{
+    "image": "0014_c014_00039385_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "red",
+        "visible_features": [
+            "front license plate",
+            "headlights",
+            "side mirrors",
+            "rearview mirrors",
+            "front bumper",
+            "front grille",
+            "wheels"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "image": "0102_c013_00007965_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "black pickup truck",
+        "primary_color": "black",
+        "visible_features": [
+            "tail lights",
+            "license plate",
+            "rear bumper",
+            "side mirrors"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

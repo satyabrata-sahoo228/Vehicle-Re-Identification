@@ -1,0 +1,1 @@
+This is an image of vehicleID 043 in cameraID c013 of colorID blue and typeID van.

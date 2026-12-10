@@ -1,0 +1,17 @@
+{
+    "image": "0086_c017_00080750_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "utility vehicle",
+        "primary_color": "white",
+        "visible_features": [
+            "license plate",
+            "roof rack"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

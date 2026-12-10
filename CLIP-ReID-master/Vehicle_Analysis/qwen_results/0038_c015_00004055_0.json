@@ -1,0 +1,20 @@
+{
+    "image": "0038_c015_00004055_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "taxi",
+        "primary_color": "red",
+        "visible_features": [
+            "taxi sign",
+            "windshield wipers",
+            "steering wheel",
+            "front bumper",
+            "headlights"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

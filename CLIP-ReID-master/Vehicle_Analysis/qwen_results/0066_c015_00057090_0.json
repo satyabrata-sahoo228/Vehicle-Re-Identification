@@ -1,0 +1,19 @@
+{
+    "image": "0066_c015_00057090_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "bus body",
+            "rear lights",
+            "number plate",
+            "advertising text"
+        ],
+        "viewpoint": "front-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

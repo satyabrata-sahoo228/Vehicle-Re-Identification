@@ -1,0 +1,16 @@
+{
+    "image": "0027_c013_00012875_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "red",
+        "visible_features": [
+            "rear license plate",
+            "rear window",
+            "rear bumper"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

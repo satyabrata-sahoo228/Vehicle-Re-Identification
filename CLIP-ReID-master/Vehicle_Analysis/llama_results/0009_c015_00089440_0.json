@@ -1,0 +1,15 @@
+{
+    "image": "0009_c015_00089440_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "off-road vehicle",
+        "primary_color": "dark gray",
+        "visible_features": [
+            "tire",
+            "license plate"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

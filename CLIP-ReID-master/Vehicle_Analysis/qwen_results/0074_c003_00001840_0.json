@@ -1,0 +1,18 @@
+{
+    "image": "0074_c003_00001840_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "gray",
+        "visible_features": [
+            "tailgate",
+            "rear lights",
+            "license plate"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

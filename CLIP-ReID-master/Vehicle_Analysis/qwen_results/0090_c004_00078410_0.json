@@ -1,0 +1,17 @@
+{
+    "image": "0090_c004_00078410_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "Sedan",
+        "primary_color": "Blue",
+        "visible_features": [
+            "Tall windows",
+            "Tail lights"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

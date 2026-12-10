@@ -1,0 +1,18 @@
+{
+    "image": "0074_c015_00085820_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "gray",
+        "visible_features": [
+            "tail lights",
+            "license plate",
+            "cargo area"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

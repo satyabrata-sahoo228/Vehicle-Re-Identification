@@ -1,0 +1,21 @@
+{
+    "image": "0061_c010_00080105_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "utility vehicle",
+        "primary_color": "white",
+        "visible_features": [
+            "pickup bed",
+            "side mirrors",
+            "tire",
+            "hood",
+            "license plate",
+            "hood emblem"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "image": "0086_c015_00081775_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact pickup truck",
+        "primary_color": "silver",
+        "visible_features": [
+            "hood",
+            "front bumper",
+            "headlights",
+            "grille",
+            "side mirrors",
+            "rearview mirrors",
+            "license plate",
+            "roof rack"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

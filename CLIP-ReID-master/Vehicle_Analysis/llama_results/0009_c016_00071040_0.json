@@ -1,0 +1,17 @@
+{
+    "image": "0009_c016_00071040_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "dark gray",
+        "visible_features": [
+            "tinted windows",
+            "front grille",
+            "headlights",
+            "roof rails"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

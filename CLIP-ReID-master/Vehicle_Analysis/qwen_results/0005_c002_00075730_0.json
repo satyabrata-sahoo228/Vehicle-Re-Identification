@@ -1,0 +1,20 @@
+{
+    "image": "0005_c002_00075730_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "orange",
+        "visible_features": [
+            "roof rack",
+            "rear window",
+            "side mirrors",
+            "taillights",
+            "wheels"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

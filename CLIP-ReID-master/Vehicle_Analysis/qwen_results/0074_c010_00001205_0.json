@@ -1,0 +1,17 @@
+{
+    "image": "0074_c010_00001205_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "truck",
+        "primary_color": "silver",
+        "visible_features": [
+            "license plate",
+            "rear bumper"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

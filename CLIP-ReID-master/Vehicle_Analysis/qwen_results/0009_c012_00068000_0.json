@@ -1,0 +1,20 @@
+{
+    "image": "0009_c012_00068000_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "black",
+        "visible_features": [
+            "tire",
+            "wiper",
+            "tail light",
+            "rear bumper",
+            "roof rack"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

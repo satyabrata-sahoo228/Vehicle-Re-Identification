@@ -1,0 +1,17 @@
+{
+    "image": "0014_c015_00039395_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "towing vehicle",
+        "primary_color": "red",
+        "visible_features": [
+            "towing light",
+            "emergency lights"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

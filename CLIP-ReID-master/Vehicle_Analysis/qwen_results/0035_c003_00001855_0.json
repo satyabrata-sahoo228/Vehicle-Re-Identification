@@ -1,0 +1,23 @@
+{
+    "image": "0035_c003_00001855_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "taxi",
+        "primary_color": "red",
+        "visible_features": [
+            "taxi sign",
+            "license plate",
+            "rear lights",
+            "wiper",
+            "windshield wiper",
+            "rearview mirror",
+            "side mirror",
+            "hood"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

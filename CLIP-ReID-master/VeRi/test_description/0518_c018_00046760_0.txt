@@ -1,0 +1,1 @@
+This is an image of vehicleID 518 in cameraID c018 of colorID gray and typeID sedan.

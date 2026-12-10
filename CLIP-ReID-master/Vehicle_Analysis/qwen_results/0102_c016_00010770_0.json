@@ -1,0 +1,22 @@
+{
+    "image": "0102_c016_00010770_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "dark blue",
+        "visible_features": [
+            "windsheild",
+            "windsheild wiper",
+            "side mirror",
+            "grille",
+            "headlights",
+            "front bumper",
+            "rearview mirror"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

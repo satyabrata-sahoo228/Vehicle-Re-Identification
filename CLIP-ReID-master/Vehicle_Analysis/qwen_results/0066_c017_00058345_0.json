@@ -1,0 +1,18 @@
+{
+    "image": "0066_c017_00058345_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minibus",
+        "primary_color": "green",
+        "visible_features": [
+            "front windshield",
+            "side windows",
+            "number plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

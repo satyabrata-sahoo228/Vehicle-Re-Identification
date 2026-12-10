@@ -1,0 +1,22 @@
+{
+    "image": "0065_c015_00067325_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "windshield",
+            "front windshield wipers",
+            "number plate",
+            "emergency lights",
+            "air conditioning vents",
+            "emergency door",
+            "emergency door handle"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

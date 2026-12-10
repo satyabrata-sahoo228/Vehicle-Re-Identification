@@ -1,0 +1,21 @@
+{
+    "image": "0101_c016_00047295_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "gray",
+        "visible_features": [
+            "front grille",
+            "headlights",
+            "hood",
+            "side mirrors",
+            "rearview mirrors",
+            "tires"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the vehicle's make and model"
+        ]
+    }
+}

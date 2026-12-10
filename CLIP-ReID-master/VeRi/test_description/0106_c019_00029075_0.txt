@@ -1,0 +1,1 @@
+This is an image of vehicleID 106 in cameraID c019 of colorID green and typeID pickup.

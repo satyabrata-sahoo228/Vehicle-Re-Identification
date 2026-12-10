@@ -1,0 +1,22 @@
+{
+    "image": "0065_c004_00060105_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "number plate",
+            "wipers",
+            "headlights",
+            "rear lights",
+            "wheels",
+            "route number",
+            "company logo"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

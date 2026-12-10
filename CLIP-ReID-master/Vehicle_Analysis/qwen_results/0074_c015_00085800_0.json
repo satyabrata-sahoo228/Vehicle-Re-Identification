@@ -1,0 +1,19 @@
+{
+    "image": "0074_c015_00085800_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "truck",
+        "primary_color": "silver",
+        "visible_features": [
+            "tailgate",
+            "license plate",
+            "rear lights",
+            "side mirrors"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

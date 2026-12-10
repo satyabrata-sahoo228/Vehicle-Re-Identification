@@ -1,0 +1,19 @@
+{
+    "image": "0002_c006_00083525_1.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "yellow",
+        "visible_features": [
+            "front grille",
+            "headlights",
+            "side mirrors",
+            "rear bumper"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

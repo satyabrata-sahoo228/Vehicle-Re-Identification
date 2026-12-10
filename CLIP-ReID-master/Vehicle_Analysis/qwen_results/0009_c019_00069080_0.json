@@ -1,0 +1,17 @@
+{
+    "image": "0009_c019_00069080_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "gray",
+        "visible_features": [
+            "front grille",
+            "headlights"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of rear features"
+        ]
+    }
+}

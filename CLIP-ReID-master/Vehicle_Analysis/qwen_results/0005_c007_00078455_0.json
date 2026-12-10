@@ -1,0 +1,19 @@
+{
+    "image": "0005_c007_00078455_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "orange",
+        "visible_features": [
+            "windows",
+            "doors",
+            "wheels",
+            "hood"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

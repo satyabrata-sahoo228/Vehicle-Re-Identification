@@ -1,0 +1,18 @@
+{
+    "image": "0074_c016_00085515_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "silver",
+        "visible_features": [
+            "open cargo bed",
+            "dual exhaust pipes",
+            "tall windows"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the manufacturer or model"
+        ]
+    }
+}

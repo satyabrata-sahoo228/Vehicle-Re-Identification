@@ -1,0 +1,1 @@
+This is an image of vehicleID 317 in cameraID c011 of colorID white and typeID sedan.

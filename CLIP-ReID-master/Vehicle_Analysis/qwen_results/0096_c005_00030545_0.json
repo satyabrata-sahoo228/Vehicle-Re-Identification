@@ -1,0 +1,17 @@
+{
+    "image": "0096_c005_00030545_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "gray",
+        "visible_features": [
+            "luggage rack",
+            "rearview mirror"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "image": "0074_c010_00001190_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "white",
+        "visible_features": [
+            "cargo area",
+            "license plate"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

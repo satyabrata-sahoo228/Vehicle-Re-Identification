@@ -1,0 +1,19 @@
+{
+    "image": "0035_c006_00001150_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "red",
+        "visible_features": [
+            "headlights",
+            "tire",
+            "license plate",
+            "taxi sign"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

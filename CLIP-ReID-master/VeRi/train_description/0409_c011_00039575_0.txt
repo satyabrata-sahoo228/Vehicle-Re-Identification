@@ -1,0 +1,1 @@
+This is an image of vehicleID 409 in cameraID c011 of colorID black and typeID mpv.

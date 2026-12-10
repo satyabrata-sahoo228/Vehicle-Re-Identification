@@ -1,0 +1,2099 @@
+{
+    "matched_images": 1000,
+    "categorical_results": [
+        {
+            "attribute": "vehicle_type",
+            "paired_images": 1000,
+            "cohens_kappa": 0.23301905226651232
+        },
+        {
+            "attribute": "primary_color",
+            "paired_images": 1000,
+            "cohens_kappa": 0.6867527389055393
+        },
+        {
+            "attribute": "viewpoint",
+            "paired_images": 1000,
+            "cohens_kappa": 0.33926875015224234
+        },
+        {
+            "attribute": "image_quality_or_occlusion",
+            "paired_images": 1000,
+            "cohens_kappa": 0.02958616052325924
+        }
+    ],
+    "average_categorical_kappa": 0.3221566754618883,
+    "visible_feature_results": [
+        {
+            "feature": "4 doors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "4 wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "440-639-6666",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "5 windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "a license plate",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "a roof-mounted air conditioning unit",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "advertisement on the side",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "advertising",
+            "cohens_kappa": 0.0,
+            "qwen_present": 9,
+            "llama_present": 0
+        },
+        {
+            "feature": "advertising banner",
+            "cohens_kappa": 0.0,
+            "qwen_present": 20,
+            "llama_present": 0
+        },
+        {
+            "feature": "advertising logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "advertising on the side",
+            "cohens_kappa": 0.0,
+            "qwen_present": 7,
+            "llama_present": 0
+        },
+        {
+            "feature": "advertising screen",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "advertising stickers",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "advertising text",
+            "cohens_kappa": 0.0,
+            "qwen_present": 9,
+            "llama_present": 0
+        },
+        {
+            "feature": "air conditioning unit",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "air conditioning unit on the roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 3
+        },
+        {
+            "feature": "air conditioning vents",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "ambulance cross",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "ambulance cross on roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "ambulance cross symbol",
+            "cohens_kappa": 0.0,
+            "qwen_present": 4,
+            "llama_present": 0
+        },
+        {
+            "feature": "ambulance logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "ambulance markings",
+            "cohens_kappa": 0.0,
+            "qwen_present": 11,
+            "llama_present": 0
+        },
+        {
+            "feature": "antenna",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "bed",
+            "cohens_kappa": 0.06101135947233427,
+            "qwen_present": 4,
+            "llama_present": 84
+        },
+        {
+            "feature": "bed cover",
+            "cohens_kappa": 0.06697850318471321,
+            "qwen_present": 4,
+            "llama_present": 77
+        },
+        {
+            "feature": "black rear window",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "black roof rack",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "blue and white markings",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "blue license plate",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "brake light",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "brakes",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bumper",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus body",
+            "cohens_kappa": 0.0,
+            "qwen_present": 9,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus company logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus destination sign",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus destination 体育中心",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus doors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus front",
+            "cohens_kappa": -0.0010010010010010895,
+            "qwen_present": 1,
+            "llama_present": 1
+        },
+        {
+            "feature": "bus license plate",
+            "cohens_kappa": -0.0010010010010010895,
+            "qwen_present": 1,
+            "llama_present": 1
+        },
+        {
+            "feature": "bus logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus logo with horse and chinese characters",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus model",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus number",
+            "cohens_kappa": 0.0,
+            "qwen_present": 15,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus number 27",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus number 2750",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus number 2779",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus rear",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "bus roof",
+            "cohens_kappa": -0.0019792182088074206,
+            "qwen_present": 1,
+            "llama_present": 80
+        },
+        {
+            "feature": "bus roof with a large air conditioning unit",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "bus route",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus route 400-659-8858",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus route 50",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus route information",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus route number",
+            "cohens_kappa": 0.0,
+            "qwen_present": 5,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus route number 4001659-6666",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus route sign",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus side",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "bus stop signs",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "bus wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "bus windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "cargo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "cargo area",
+            "cohens_kappa": 0.0,
+            "qwen_present": 12,
+            "llama_present": 0
+        },
+        {
+            "feature": "cargo area with items",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "cargo bed",
+            "cohens_kappa": 0.0,
+            "qwen_present": 5,
+            "llama_present": 0
+        },
+        {
+            "feature": "cargo bed contents",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "cargo bed with items",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "cargo in back",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "cargo in bed",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "chevrolet logo",
+            "cohens_kappa": 0.42462600690448793,
+            "qwen_present": 6,
+            "llama_present": 8
+        },
+        {
+            "feature": "chinese characters on the side",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "chrome grille",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "company logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "contact number",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "curved body",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "curved roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 9,
+            "llama_present": 0
+        },
+        {
+            "feature": "curved roofline",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 3
+        },
+        {
+            "feature": "curved windshield",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "destination display",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "destination sign",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "digital display",
+            "cohens_kappa": 0.0,
+            "qwen_present": 5,
+            "llama_present": 0
+        },
+        {
+            "feature": "door handle",
+            "cohens_kappa": 0.0,
+            "qwen_present": 6,
+            "llama_present": 0
+        },
+        {
+            "feature": "door handles",
+            "cohens_kappa": 0.0,
+            "qwen_present": 11,
+            "llama_present": 0
+        },
+        {
+            "feature": "doors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 60,
+            "llama_present": 0
+        },
+        {
+            "feature": "driver inside",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "driver visible",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "driver visible through window",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "driver visible through windshield",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "dual exhaust pipes",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "emergency door",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "emergency door handle",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "emergency lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 33,
+            "llama_present": 0
+        },
+        {
+            "feature": "emergency markings",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "emergency phone",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "five wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "flasher",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "fog lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 4
+        },
+        {
+            "feature": "four doors",
+            "cohens_kappa": 0.01697665709649221,
+            "qwen_present": 8,
+            "llama_present": 57
+        },
+        {
+            "feature": "four wheels",
+            "cohens_kappa": 0.2471769134253451,
+            "qwen_present": 3,
+            "llama_present": 5
+        },
+        {
+            "feature": "front and rear doors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 3
+        },
+        {
+            "feature": "front and rear license plates",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 2
+        },
+        {
+            "feature": "front and rear lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 6
+        },
+        {
+            "feature": "front and rear wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 5
+        },
+        {
+            "feature": "front bumper",
+            "cohens_kappa": 0.00907605442396986,
+            "qwen_present": 143,
+            "llama_present": 146
+        },
+        {
+            "feature": "front door",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "front grill",
+            "cohens_kappa": 0.0,
+            "qwen_present": 6,
+            "llama_present": 0
+        },
+        {
+            "feature": "front grille",
+            "cohens_kappa": 0.2892660252945627,
+            "qwen_present": 139,
+            "llama_present": 320
+        },
+        {
+            "feature": "front headlights",
+            "cohens_kappa": -0.0038038884192732603,
+            "qwen_present": 36,
+            "llama_present": 2
+        },
+        {
+            "feature": "front license plate",
+            "cohens_kappa": 0.0022172949002217113,
+            "qwen_present": 6,
+            "llama_present": 140
+        },
+        {
+            "feature": "front lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "front wheel",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "front wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 2
+        },
+        {
+            "feature": "front windshield",
+            "cohens_kappa": 0.16491122479687026,
+            "qwen_present": 120,
+            "llama_present": 17
+        },
+        {
+            "feature": "front windshield wipers",
+            "cohens_kappa": 0.0,
+            "qwen_present": 4,
+            "llama_present": 0
+        },
+        {
+            "feature": "grille",
+            "cohens_kappa": 0.15629322268326418,
+            "qwen_present": 45,
+            "llama_present": 30
+        },
+        {
+            "feature": "headlight",
+            "cohens_kappa": 0.20651713922979265,
+            "qwen_present": 3,
+            "llama_present": 16
+        },
+        {
+            "feature": "headlights",
+            "cohens_kappa": 0.38533554991687813,
+            "qwen_present": 245,
+            "llama_present": 416
+        },
+        {
+            "feature": "hood",
+            "cohens_kappa": -0.0019952394287314767,
+            "qwen_present": 228,
+            "llama_present": 1
+        },
+        {
+            "feature": "hood emblem",
+            "cohens_kappa": 0.0,
+            "qwen_present": 21,
+            "llama_present": 0
+        },
+        {
+            "feature": "hood logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "hood ornament",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "hood scoop",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "hood visible",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "horse logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "ladder",
+            "cohens_kappa": -0.001335113484646211,
+            "qwen_present": 1,
+            "llama_present": 2
+        },
+        {
+            "feature": "ladder on back",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "ladder on roof",
+            "cohens_kappa": -0.0030090270812437314,
+            "qwen_present": 3,
+            "llama_present": 3
+        },
+        {
+            "feature": "lamps",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "large front windshield",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 31
+        },
+        {
+            "feature": "large windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 71
+        },
+        {
+            "feature": "license plate",
+            "cohens_kappa": 0.0993803122489394,
+            "qwen_present": 339,
+            "llama_present": 161
+        },
+        {
+            "feature": "license plate visible",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "license plate with characters 'a8b'",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "lights on back",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "loaded bed",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 5,
+            "llama_present": 0
+        },
+        {
+            "feature": "logo of a horse",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "luggage rack",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "medical equipment on back",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "mirrors",
+            "cohens_kappa": -0.0016694490818029983,
+            "qwen_present": 1,
+            "llama_present": 5
+        },
+        {
+            "feature": "multiple rows of windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "multiple wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "multiple windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 27
+        },
+        {
+            "feature": "number 27",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "number 2750",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "number 50",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "number 779",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "number plate",
+            "cohens_kappa": 0.0,
+            "qwen_present": 39,
+            "llama_present": 0
+        },
+        {
+            "feature": "number plate visible",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "open back door",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "open bed",
+            "cohens_kappa": 0.0,
+            "qwen_present": 6,
+            "llama_present": 0
+        },
+        {
+            "feature": "open cargo area",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "open cargo bed",
+            "cohens_kappa": 0.0,
+            "qwen_present": 22,
+            "llama_present": 0
+        },
+        {
+            "feature": "open door",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "open rear door",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "open roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "open tailgate",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "passenger window",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "passenger windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "passengers",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "person inside",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "pickup bed",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "police badge",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "police emblem",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "police insignia",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "police lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "police markings",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "r",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "rear bumper",
+            "cohens_kappa": 0.049981527418588634,
+            "qwen_present": 81,
+            "llama_present": 39
+        },
+        {
+            "feature": "rear cargo door",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "rear door",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 2
+        },
+        {
+            "feature": "rear door handle",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "rear license plate",
+            "cohens_kappa": -0.009463722397476282,
+            "qwen_present": 5,
+            "llama_present": 75
+        },
+        {
+            "feature": "rear light",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "rear lights",
+            "cohens_kappa": 0.10097813578826231,
+            "qwen_present": 206,
+            "llama_present": 28
+        },
+        {
+            "feature": "rear luggage compartment",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "rear spoiler",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 30
+        },
+        {
+            "feature": "rear taillight",
+            "cohens_kappa": 0.0,
+            "qwen_present": 4,
+            "llama_present": 0
+        },
+        {
+            "feature": "rear taillights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 11,
+            "llama_present": 0
+        },
+        {
+            "feature": "rear view",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "rear view mirrors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "rear wheel",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "rear wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 24
+        },
+        {
+            "feature": "rear window",
+            "cohens_kappa": 0.1404956764327966,
+            "qwen_present": 134,
+            "llama_present": 289
+        },
+        {
+            "feature": "rear windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 3
+        },
+        {
+            "feature": "rear windshield",
+            "cohens_kappa": 0.0,
+            "qwen_present": 8,
+            "llama_present": 0
+        },
+        {
+            "feature": "rear windshield wiper",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "rear windshield wipers",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "rear wiper",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "rearview mirror",
+            "cohens_kappa": 0.01446801593107383,
+            "qwen_present": 96,
+            "llama_present": 3
+        },
+        {
+            "feature": "rearview mirror on the left side",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "rearview mirrors",
+            "cohens_kappa": -0.008064516129032251,
+            "qwen_present": 8,
+            "llama_present": 8
+        },
+        {
+            "feature": "red and white advertisement on the back",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red and white license plate",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red and white markings",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red and white roof lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red and white side lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red and white striped bumper",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red and white stripes",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red and yellow color scheme",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red brake light",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red brake lights",
+            "cohens_kappa": -0.001502253380070151,
+            "qwen_present": 3,
+            "llama_present": 1
+        },
+        {
+            "feature": "red color",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "red emergency lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red flashing lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red license plate",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "red light",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "red roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "red roof bars",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red roof lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red roof sign",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "red tail lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 3
+        },
+        {
+            "feature": "red taillight",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "red taillights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 6,
+            "llama_present": 0
+        },
+        {
+            "feature": "road",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 17,
+            "llama_present": 0
+        },
+        {
+            "feature": "roof lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "roof rack",
+            "cohens_kappa": 0.035204762393513334,
+            "qwen_present": 95,
+            "llama_present": 3
+        },
+        {
+            "feature": "roof rails",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 6
+        },
+        {
+            "feature": "roof sign",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "roof vents",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "roof-mounted equipment",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "roof-mounted luggage compartment",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "route display",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "route information",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "route information display",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "route number",
+            "cohens_kappa": 0.0,
+            "qwen_present": 11,
+            "llama_present": 0
+        },
+        {
+            "feature": "shell logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "side doors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "side mirror",
+            "cohens_kappa": 0.042631075068987,
+            "qwen_present": 27,
+            "llama_present": 9
+        },
+        {
+            "feature": "side mirrors",
+            "cohens_kappa": 0.055945393013517974,
+            "qwen_present": 376,
+            "llama_present": 171
+        },
+        {
+            "feature": "side steps",
+            "cohens_kappa": 0.36084733382030676,
+            "qwen_present": 3,
+            "llama_present": 8
+        },
+        {
+            "feature": "side stripes",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "side windows",
+            "cohens_kappa": 0.1679566563467494,
+            "qwen_present": 33,
+            "llama_present": 20
+        },
+        {
+            "feature": "sides",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "silver roof rack",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "siren",
+            "cohens_kappa": 0.0,
+            "qwen_present": 10,
+            "llama_present": 0
+        },
+        {
+            "feature": "siren light",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "sirens",
+            "cohens_kappa": 0.0,
+            "qwen_present": 10,
+            "llama_present": 0
+        },
+        {
+            "feature": "slender headlights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "small windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "solar panels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "spoiler",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 18
+        },
+        {
+            "feature": "spoilers",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "steering wheel",
+            "cohens_kappa": 0.0,
+            "qwen_present": 6,
+            "llama_present": 0
+        },
+        {
+            "feature": "sticker",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "sticker on windshield",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "stretcher",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "striped design",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "stripes",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "sunroof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 5,
+            "llama_present": 0
+        },
+        {
+            "feature": "suspension",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "suspension system",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tail light",
+            "cohens_kappa": -0.0034403669724769603,
+            "qwen_present": 4,
+            "llama_present": 3
+        },
+        {
+            "feature": "tail lights",
+            "cohens_kappa": -0.0007747933884296732,
+            "qwen_present": 32,
+            "llama_present": 32
+        },
+        {
+            "feature": "tailgate",
+            "cohens_kappa": -0.00190839694656475,
+            "qwen_present": 20,
+            "llama_present": 1
+        },
+        {
+            "feature": "taillight",
+            "cohens_kappa": -0.0016694490818029983,
+            "qwen_present": 5,
+            "llama_present": 1
+        },
+        {
+            "feature": "taillights",
+            "cohens_kappa": -0.0035419126328215533,
+            "qwen_present": 15,
+            "llama_present": 2
+        },
+        {
+            "feature": "tall body",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall doors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall front bumper",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall front windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall rear bumper",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall rear lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall rear window",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall rear windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall rearview mirror",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall rearview mirrors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall roof rack",
+            "cohens_kappa": 0.0,
+            "qwen_present": 6,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall roofline",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall side mirrors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall tires",
+            "cohens_kappa": 0.0,
+            "qwen_present": 5,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 18,
+            "llama_present": 0
+        },
+        {
+            "feature": "tall, narrow front grille",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "taxi light",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "taxi light on top",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "taxi logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "taxi roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "taxi sign",
+            "cohens_kappa": 0.0,
+            "qwen_present": 97,
+            "llama_present": 0
+        },
+        {
+            "feature": "taxi sign on roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 6,
+            "llama_present": 0
+        },
+        {
+            "feature": "taxi sign on side",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "taxi sign on top",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "tinted rear window",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 3
+        },
+        {
+            "feature": "tinted rear windows",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 17
+        },
+        {
+            "feature": "tinted windows",
+            "cohens_kappa": -0.0062893081761006275,
+            "qwen_present": 25,
+            "llama_present": 49
+        },
+        {
+            "feature": "tire",
+            "cohens_kappa": 0.16697168965908948,
+            "qwen_present": 111,
+            "llama_present": 61
+        },
+        {
+            "feature": "tire cover",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 9
+        },
+        {
+            "feature": "tire on roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "tire type: steel",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "tire visible",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tire visible on rear side",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tire visible on the rear side",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tires",
+            "cohens_kappa": 0.011909780775716694,
+            "qwen_present": 36,
+            "llama_present": 43
+        },
+        {
+            "feature": "top roof rack",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "top vent",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tow arm",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "tow bar",
+            "cohens_kappa": -0.0010010010010010895,
+            "qwen_present": 1,
+            "llama_present": 1
+        },
+        {
+            "feature": "tow hitch",
+            "cohens_kappa": -0.003792103502118893,
+            "qwen_present": 2,
+            "llama_present": 34
+        },
+        {
+            "feature": "tow hook",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tow hooks",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "tow trailer",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "tow truck",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tow truck bed",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "tow truck logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "towing light",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "truck bed",
+            "cohens_kappa": 0.0,
+            "qwen_present": 2,
+            "llama_present": 0
+        },
+        {
+            "feature": "twin exhaust pipes",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "twin exhausts",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "twin rear wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "twin- or three- door body style",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "two doors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 13
+        },
+        {
+            "feature": "two front and two rear wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "two headlights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 9
+        },
+        {
+            "feature": "two rear lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 7
+        },
+        {
+            "feature": "two rearview mirrors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "two side mirrors",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 2
+        },
+        {
+            "feature": "two taillights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 1
+        },
+        {
+            "feature": "two wheels",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 6
+        },
+        {
+            "feature": "wheel",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 2
+        },
+        {
+            "feature": "wheels",
+            "cohens_kappa": -0.005727533069684876,
+            "qwen_present": 56,
+            "llama_present": 3
+        },
+        {
+            "feature": "window",
+            "cohens_kappa": 0.15228113440197277,
+            "qwen_present": 12,
+            "llama_present": 1
+        },
+        {
+            "feature": "window with logo",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "windows",
+            "cohens_kappa": -0.003935426873343362,
+            "qwen_present": 98,
+            "llama_present": 2
+        },
+        {
+            "feature": "windscreen",
+            "cohens_kappa": 0.0,
+            "qwen_present": 0,
+            "llama_present": 15
+        },
+        {
+            "feature": "windscreens",
+            "cohens_kappa": 0.0,
+            "qwen_present": 3,
+            "llama_present": 0
+        },
+        {
+            "feature": "windsheild",
+            "cohens_kappa": 0.0,
+            "qwen_present": 6,
+            "llama_present": 0
+        },
+        {
+            "feature": "windsheild wiper",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "windshield",
+            "cohens_kappa": -0.012145748987854033,
+            "qwen_present": 42,
+            "llama_present": 7
+        },
+        {
+            "feature": "windshield wiper",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "windshield wipers",
+            "cohens_kappa": -0.0037559901567154608,
+            "qwen_present": 29,
+            "llama_present": 2
+        },
+        {
+            "feature": "wiper",
+            "cohens_kappa": 0.0,
+            "qwen_present": 4,
+            "llama_present": 0
+        },
+        {
+            "feature": "wiper arms",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "wiper blades",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "wipers",
+            "cohens_kappa": 0.0,
+            "qwen_present": 25,
+            "llama_present": 0
+        },
+        {
+            "feature": "wooden items in back",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "worn roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "worn tires",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "w横大洋下线东洋",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "yellow emergency lights",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "yellow license plate",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "yellow roof",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        },
+        {
+            "feature": "神",
+            "cohens_kappa": 0.0,
+            "qwen_present": 1,
+            "llama_present": 0
+        }
+    ],
+    "average_visible_feature_kappa": 0.009700379664424483
+}

@@ -1,0 +1,19 @@
+{
+    "image": "0002_c009_00084480_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "taxi",
+        "primary_color": "yellow",
+        "visible_features": [
+            "front windshield",
+            "side windows",
+            "rear window",
+            "taxi sign"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

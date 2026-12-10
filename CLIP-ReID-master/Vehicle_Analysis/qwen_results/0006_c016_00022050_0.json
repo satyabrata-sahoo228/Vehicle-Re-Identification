@@ -1,0 +1,19 @@
+{
+    "image": "0006_c016_00022050_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "orange",
+        "visible_features": [
+            "tire",
+            "rear bumper",
+            "side mirror",
+            "rear window"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

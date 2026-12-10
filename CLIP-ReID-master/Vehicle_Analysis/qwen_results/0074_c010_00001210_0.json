@@ -1,0 +1,19 @@
+{
+    "image": "0074_c010_00001210_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "silver",
+        "visible_features": [
+            "rear lights",
+            "number plate",
+            "side mirrors",
+            "cargo area"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

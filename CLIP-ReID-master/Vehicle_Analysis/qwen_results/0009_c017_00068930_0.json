@@ -1,0 +1,19 @@
+{
+    "image": "0009_c017_00068930_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "black",
+        "visible_features": [
+            "hood",
+            "rear window",
+            "side mirrors",
+            "tires"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

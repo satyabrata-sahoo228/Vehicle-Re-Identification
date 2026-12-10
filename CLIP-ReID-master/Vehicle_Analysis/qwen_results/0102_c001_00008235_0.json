@@ -1,0 +1,19 @@
+{
+    "image": "0102_c001_00008235_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "truck",
+        "primary_color": "black",
+        "visible_features": [
+            "tire",
+            "hood",
+            "front bumper",
+            "side mirrors"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

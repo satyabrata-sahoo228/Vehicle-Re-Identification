@@ -1,0 +1,18 @@
+{
+    "image": "0090_c004_00078385_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "motorcycle",
+        "primary_color": "black",
+        "visible_features": [
+            "headlights",
+            "taillights",
+            "license plate"
+        ],
+        "viewpoint": "front-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

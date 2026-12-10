@@ -1,0 +1,19 @@
+{
+    "image": "0096_c013_00025130_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "black",
+        "visible_features": [
+            "front grille",
+            "headlights",
+            "rear lights",
+            "roof rack"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

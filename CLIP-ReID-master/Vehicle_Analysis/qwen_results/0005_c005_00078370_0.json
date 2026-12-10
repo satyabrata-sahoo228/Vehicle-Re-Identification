@@ -1,0 +1,18 @@
+{
+    "image": "0005_c005_00078370_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "ambulance",
+        "primary_color": "orange",
+        "visible_features": [
+            "emergency lights",
+            "siren",
+            "stretcher"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

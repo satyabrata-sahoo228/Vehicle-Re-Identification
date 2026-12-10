@@ -1,0 +1,17 @@
+{
+    "image": "0006_c017_00023885_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "orange",
+        "visible_features": [
+            "rear window",
+            "tail lights"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "moderate",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

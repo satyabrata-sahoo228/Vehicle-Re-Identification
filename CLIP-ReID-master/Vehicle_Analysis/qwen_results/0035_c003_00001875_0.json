@@ -1,0 +1,20 @@
+{
+    "image": "0035_c003_00001875_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "red",
+        "visible_features": [
+            "rear lights",
+            "license plate",
+            "side mirrors",
+            "rearview mirror",
+            "hood emblem"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

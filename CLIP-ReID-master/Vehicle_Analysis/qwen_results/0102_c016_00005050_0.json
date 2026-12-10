@@ -1,0 +1,17 @@
+{
+    "image": "0102_c016_00005050_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "green",
+        "visible_features": [
+            "open bed",
+            "cargo in bed"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

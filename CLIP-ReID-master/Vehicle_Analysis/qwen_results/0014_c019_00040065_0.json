@@ -1,0 +1,21 @@
+{
+    "image": "0014_c019_00040065_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "taxi",
+        "primary_color": "red",
+        "visible_features": [
+            "taxi sign",
+            "rear window",
+            "license plate",
+            "side mirror",
+            "headlight",
+            "taillight"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "moderate",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

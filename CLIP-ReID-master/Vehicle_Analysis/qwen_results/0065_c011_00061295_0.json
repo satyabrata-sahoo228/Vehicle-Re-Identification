@@ -1,0 +1,18 @@
+{
+    "image": "0065_c011_00061295_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "rear lights",
+            "wipers",
+            "advertising banner"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

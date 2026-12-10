@@ -1,0 +1,15 @@
+{
+    "image": "0096_c012_00025285_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "black",
+        "visible_features": [
+            "ladder on roof",
+            "tire on roof"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

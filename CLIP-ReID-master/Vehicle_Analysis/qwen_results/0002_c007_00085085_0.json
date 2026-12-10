@@ -1,0 +1,20 @@
+{
+    "image": "0002_c007_00085085_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "yellow",
+        "visible_features": [
+            "four doors",
+            "five wheels",
+            "curved roof",
+            "slender headlights",
+            "small windows"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

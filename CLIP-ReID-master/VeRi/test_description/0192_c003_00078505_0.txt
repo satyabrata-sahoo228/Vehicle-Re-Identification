@@ -1,0 +1,1 @@
+This is an image of vehicleID 192 in cameraID c003 of colorID red and typeID suv.

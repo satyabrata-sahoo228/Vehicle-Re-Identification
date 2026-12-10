@@ -1,0 +1,18 @@
+{
+    "image": "0102_c001_00008195_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "black",
+        "visible_features": [
+            "front grille",
+            "rear taillights",
+            "side mirrors"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

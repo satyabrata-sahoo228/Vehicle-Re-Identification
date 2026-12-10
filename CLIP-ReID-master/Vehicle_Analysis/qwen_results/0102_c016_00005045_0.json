@@ -1,0 +1,17 @@
+{
+    "image": "0102_c016_00005045_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "truck",
+        "primary_color": "green",
+        "visible_features": [
+            "open cargo bed",
+            "cargo bed contents"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of cargo bed contents"
+        ]
+    }
+}

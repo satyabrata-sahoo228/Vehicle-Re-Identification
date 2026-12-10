@@ -1,0 +1,21 @@
+{
+    "image": "0065_c015_00067320_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "digital display",
+            "air conditioning unit",
+            "wipers",
+            "windshield wipers",
+            "rearview mirrors",
+            "license plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

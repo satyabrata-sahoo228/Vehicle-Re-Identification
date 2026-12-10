@@ -1,0 +1,20 @@
+{
+    "image": "0065_c008_00059935_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "front windshield",
+            "front bumper",
+            "side windows",
+            "roof",
+            "advertising banner"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

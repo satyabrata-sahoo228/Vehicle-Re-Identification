@@ -1,0 +1,22 @@
+{
+    "image": "0102_c016_00010780_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "blue",
+        "visible_features": [
+            "hood",
+            "front windshield",
+            "front bumper",
+            "front headlights",
+            "front grill",
+            "side mirrors",
+            "rearview mirror"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the vehicle model"
+        ]
+    }
+}

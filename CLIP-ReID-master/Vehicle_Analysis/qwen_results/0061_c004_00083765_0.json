@@ -1,0 +1,17 @@
+{
+    "image": "0061_c004_00083765_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "utility vehicle",
+        "primary_color": "white",
+        "visible_features": [
+            "blue and white markings",
+            "tire"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

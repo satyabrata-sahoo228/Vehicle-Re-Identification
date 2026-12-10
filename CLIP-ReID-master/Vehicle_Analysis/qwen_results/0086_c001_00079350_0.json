@@ -1,0 +1,20 @@
+{
+    "image": "0086_c001_00079350_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "gray",
+        "visible_features": [
+            "open back door",
+            "license plate",
+            "tow truck",
+            "suspension",
+            "wheels"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

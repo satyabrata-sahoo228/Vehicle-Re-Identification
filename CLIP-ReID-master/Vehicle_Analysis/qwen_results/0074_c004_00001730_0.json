@@ -1,0 +1,24 @@
+{
+    "image": "0074_c004_00001730_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "silver",
+        "visible_features": [
+            "tire",
+            "hood",
+            "roof",
+            "side mirror",
+            "door handle",
+            "window",
+            "rearview mirror",
+            "license plate",
+            "grille"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

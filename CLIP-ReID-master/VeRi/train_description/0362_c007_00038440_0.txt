@@ -1,0 +1,1 @@
+This is an image of vehicleID 362 in cameraID c007 of colorID gray and typeID van.

@@ -1,0 +1,16 @@
+{
+    "image": "0090_c009_00078250_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "black",
+        "visible_features": [
+            "tall, narrow front grille",
+            "headlights",
+            "front bumper"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

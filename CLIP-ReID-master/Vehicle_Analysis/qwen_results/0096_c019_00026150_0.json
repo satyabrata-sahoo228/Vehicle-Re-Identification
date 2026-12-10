@@ -1,0 +1,20 @@
+{
+    "image": "0096_c019_00026150_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "Sedan",
+        "primary_color": "Gray",
+        "visible_features": [
+            "front windshield",
+            "front bumper",
+            "headlights",
+            "side mirrors",
+            "grille"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

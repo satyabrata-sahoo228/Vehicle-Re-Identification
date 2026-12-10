@@ -1,0 +1,18 @@
+{
+    "image": "0089_c005_00058830_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "gray",
+        "visible_features": [
+            "front grille",
+            "rear lights",
+            "license plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

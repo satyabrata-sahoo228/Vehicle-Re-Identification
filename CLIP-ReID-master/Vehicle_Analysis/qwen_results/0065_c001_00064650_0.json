@@ -1,0 +1,21 @@
+{
+    "image": "0065_c001_00064650_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "number 2750",
+            "license plate",
+            "wheels",
+            "rear lights",
+            "wipers",
+            "air conditioning unit"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

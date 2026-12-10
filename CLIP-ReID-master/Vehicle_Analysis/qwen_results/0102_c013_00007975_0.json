@@ -1,0 +1,18 @@
+{
+    "image": "0102_c013_00007975_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "truck",
+        "primary_color": "black",
+        "visible_features": [
+            "tail lights",
+            "license plate",
+            "hood"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "image": "0090_c009_00078235_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "black",
+        "visible_features": [
+            "front windshield",
+            "side mirrors",
+            "license plate",
+            "hood emblem"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the vehicle model"
+        ]
+    }
+}

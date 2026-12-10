@@ -1,0 +1,21 @@
+{
+    "image": "0102_c016_00005055_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "truck",
+        "primary_color": "green",
+        "visible_features": [
+            "tire",
+            "hood",
+            "license plate",
+            "rear lights",
+            "side mirrors",
+            "bed cover"
+        ],
+        "viewpoint": "front-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

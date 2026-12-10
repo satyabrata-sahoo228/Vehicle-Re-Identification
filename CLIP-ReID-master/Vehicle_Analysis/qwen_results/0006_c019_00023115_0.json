@@ -1,0 +1,19 @@
+{
+    "image": "0006_c019_00023115_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "Orange",
+        "visible_features": [
+            "rear window",
+            "roof rack",
+            "side mirrors",
+            "rear bumper"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

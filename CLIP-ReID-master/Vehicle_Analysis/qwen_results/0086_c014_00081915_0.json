@@ -1,0 +1,19 @@
+{
+    "image": "0086_c014_00081915_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "white",
+        "visible_features": [
+            "open cargo bed",
+            "license plate",
+            "rear lights",
+            "side mirrors"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

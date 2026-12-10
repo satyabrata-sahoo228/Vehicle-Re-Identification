@@ -1,0 +1,22 @@
+{
+    "image": "0009_c014_00070055_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "black",
+        "visible_features": [
+            "headlights",
+            "rear lights",
+            "steering wheel",
+            "tire",
+            "license plate",
+            "wipers",
+            "hood"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

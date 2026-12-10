@@ -1,0 +1,21 @@
+{
+    "image": "0042_c001_00085315_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "blue",
+        "visible_features": [
+            "chevrolet logo",
+            "front headlights",
+            "front bumper",
+            "side mirrors",
+            "windshield",
+            "passenger window"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the driver's face"
+        ]
+    }
+}

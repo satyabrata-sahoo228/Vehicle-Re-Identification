@@ -1,0 +1,346 @@
+feature,cohens_kappa,qwen_present,llama_present
+4 doors,0.0,3,0
+4 wheels,0.0,2,0
+440-639-6666,0.0,1,0
+5 windows,0.0,1,0
+a license plate,0.0,0,1
+a roof-mounted air conditioning unit,0.0,0,1
+advertisement on the side,0.0,1,0
+advertising,0.0,9,0
+advertising banner,0.0,20,0
+advertising logo,0.0,1,0
+advertising on the side,0.0,7,0
+advertising screen,0.0,1,0
+advertising stickers,0.0,2,0
+advertising text,0.0,9,0
+air conditioning unit,0.0,3,0
+air conditioning unit on the roof,0.0,0,3
+air conditioning vents,0.0,1,0
+ambulance cross,0.0,1,0
+ambulance cross on roof,0.0,1,0
+ambulance cross symbol,0.0,4,0
+ambulance logo,0.0,3,0
+ambulance markings,0.0,11,0
+antenna,0.0,2,0
+bed,0.06101135947233427,4,84
+bed cover,0.06697850318471321,4,77
+black rear window,0.0,1,0
+black roof rack,0.0,1,0
+blue and white markings,0.0,2,0
+blue license plate,0.0,0,1
+brake light,0.0,1,0
+brakes,0.0,1,0
+bumper,0.0,1,0
+bus,0.0,2,0
+bus body,0.0,9,0
+bus company logo,0.0,3,0
+bus destination sign,0.0,2,0
+bus destination 体育中心,0.0,1,0
+bus doors,0.0,1,0
+bus front,-0.0010010010010010895,1,1
+bus license plate,-0.0010010010010010895,1,1
+bus logo,0.0,2,0
+bus logo with horse and chinese characters,0.0,1,0
+bus model,0.0,1,0
+bus number,0.0,15,0
+bus number 27,0.0,1,0
+bus number 2750,0.0,1,0
+bus number 2779,0.0,1,0
+bus rear,0.0,0,1
+bus roof,-0.0019792182088074206,1,80
+bus roof with a large air conditioning unit,0.0,0,1
+bus route,0.0,1,0
+bus route 400-659-8858,0.0,1,0
+bus route 50,0.0,1,0
+bus route information,0.0,2,0
+bus route number,0.0,5,0
+bus route number 4001659-6666,0.0,1,0
+bus route sign,0.0,2,0
+bus side,0.0,0,1
+bus stop signs,0.0,0,1
+bus wheels,0.0,1,0
+bus windows,0.0,2,0
+cargo,0.0,2,0
+cargo area,0.0,12,0
+cargo area with items,0.0,2,0
+cargo bed,0.0,5,0
+cargo bed contents,0.0,1,0
+cargo bed with items,0.0,1,0
+cargo in back,0.0,1,0
+cargo in bed,0.0,2,0
+chevrolet logo,0.42462600690448793,6,8
+chinese characters on the side,0.0,1,0
+chrome grille,0.0,0,1
+company logo,0.0,3,0
+contact number,0.0,1,0
+curved body,0.0,1,0
+curved roof,0.0,9,0
+curved roofline,0.0,0,3
+curved windshield,0.0,1,0
+destination display,0.0,1,0
+destination sign,0.0,1,0
+digital display,0.0,5,0
+door handle,0.0,6,0
+door handles,0.0,11,0
+doors,0.0,60,0
+driver inside,0.0,1,0
+driver visible,0.0,3,0
+driver visible through window,0.0,2,0
+driver visible through windshield,0.0,2,0
+dual exhaust pipes,0.0,2,0
+emergency door,0.0,1,0
+emergency door handle,0.0,1,0
+emergency lights,0.0,33,0
+emergency markings,0.0,1,0
+emergency phone,0.0,1,0
+five wheels,0.0,2,0
+flasher,0.0,1,0
+fog lights,0.0,0,4
+four doors,0.01697665709649221,8,57
+four wheels,0.2471769134253451,3,5
+front and rear doors,0.0,0,3
+front and rear license plates,0.0,0,2
+front and rear lights,0.0,0,6
+front and rear wheels,0.0,0,5
+front bumper,0.00907605442396986,143,146
+front door,0.0,1,0
+front grill,0.0,6,0
+front grille,0.2892660252945627,139,320
+front headlights,-0.0038038884192732603,36,2
+front license plate,0.0022172949002217113,6,140
+front lights,0.0,1,0
+front wheel,0.0,1,0
+front wheels,0.0,0,2
+front windshield,0.16491122479687026,120,17
+front windshield wipers,0.0,4,0
+grille,0.15629322268326418,45,30
+headlight,0.20651713922979265,3,16
+headlights,0.38533554991687813,245,416
+hood,-0.0019952394287314767,228,1
+hood emblem,0.0,21,0
+hood logo,0.0,1,0
+hood ornament,0.0,3,0
+hood scoop,0.0,1,0
+hood visible,0.0,2,0
+horse logo,0.0,2,0
+ladder,-0.001335113484646211,1,2
+ladder on back,0.0,1,0
+ladder on roof,-0.0030090270812437314,3,3
+lamps,0.0,1,0
+large front windshield,0.0,0,31
+large windows,0.0,0,71
+license plate,0.0993803122489394,339,161
+license plate visible,0.0,2,0
+license plate with characters 'a8b',0.0,1,0
+lights on back,0.0,1,0
+loaded bed,0.0,1,0
+logo,0.0,5,0
+logo of a horse,0.0,1,0
+luggage rack,0.0,1,0
+medical equipment on back,0.0,1,0
+mirrors,-0.0016694490818029983,1,5
+multiple rows of windows,0.0,0,1
+multiple wheels,0.0,0,1
+multiple windows,0.0,0,27
+number 27,0.0,2,0
+number 2750,0.0,1,0
+number 50,0.0,1,0
+number 779,0.0,1,0
+number plate,0.0,39,0
+number plate visible,0.0,2,0
+open back door,0.0,1,0
+open bed,0.0,6,0
+open cargo area,0.0,3,0
+open cargo bed,0.0,22,0
+open door,0.0,3,0
+open rear door,0.0,1,0
+open roof,0.0,1,0
+open tailgate,0.0,1,0
+passenger window,0.0,1,0
+passenger windows,0.0,2,0
+passengers,0.0,2,0
+person inside,0.0,1,0
+pickup bed,0.0,2,0
+police badge,0.0,1,0
+police emblem,0.0,1,0
+police insignia,0.0,1,0
+police lights,0.0,3,0
+police markings,0.0,3,0
+r,0.0,1,0
+rear bumper,0.049981527418588634,81,39
+rear cargo door,0.0,0,1
+rear door,0.0,0,2
+rear door handle,0.0,2,0
+rear license plate,-0.009463722397476282,5,75
+rear light,0.0,3,0
+rear lights,0.10097813578826231,206,28
+rear luggage compartment,0.0,0,1
+rear spoiler,0.0,0,30
+rear taillight,0.0,4,0
+rear taillights,0.0,11,0
+rear view,0.0,1,0
+rear view mirrors,0.0,0,1
+rear wheel,0.0,2,0
+rear wheels,0.0,0,24
+rear window,0.1404956764327966,134,289
+rear windows,0.0,0,3
+rear windshield,0.0,8,0
+rear windshield wiper,0.0,1,0
+rear windshield wipers,0.0,1,0
+rear wiper,0.0,2,0
+rearview mirror,0.01446801593107383,96,3
+rearview mirror on the left side,0.0,1,0
+rearview mirrors,-0.008064516129032251,8,8
+red and white advertisement on the back,0.0,1,0
+red and white license plate,0.0,1,0
+red and white markings,0.0,1,0
+red and white roof lights,0.0,1,0
+red and white side lights,0.0,1,0
+red and white striped bumper,0.0,1,0
+red and white stripes,0.0,1,0
+red and yellow color scheme,0.0,1,0
+red brake light,0.0,1,0
+red brake lights,-0.001502253380070151,3,1
+red color,0.0,3,0
+red emergency lights,0.0,1,0
+red flashing lights,0.0,1,0
+red license plate,0.0,2,0
+red light,0.0,1,0
+red lights,0.0,3,0
+red roof,0.0,3,0
+red roof bars,0.0,1,0
+red roof lights,0.0,1,0
+red roof sign,0.0,1,0
+red tail lights,0.0,0,3
+red taillight,0.0,2,0
+red taillights,0.0,6,0
+road,0.0,1,0
+roof,0.0,17,0
+roof lights,0.0,2,0
+roof rack,0.035204762393513334,95,3
+roof rails,0.0,0,6
+roof sign,0.0,1,0
+roof vents,0.0,2,0
+roof-mounted equipment,0.0,1,0
+roof-mounted luggage compartment,0.0,0,1
+route display,0.0,1,0
+route information,0.0,2,0
+route information display,0.0,1,0
+route number,0.0,11,0
+shell logo,0.0,1,0
+side doors,0.0,1,0
+side mirror,0.042631075068987,27,9
+side mirrors,0.055945393013517974,376,171
+side steps,0.36084733382030676,3,8
+side stripes,0.0,1,0
+side windows,0.1679566563467494,33,20
+sides,0.0,1,0
+silver roof rack,0.0,1,0
+siren,0.0,10,0
+siren light,0.0,1,0
+sirens,0.0,10,0
+slender headlights,0.0,1,0
+small windows,0.0,1,0
+solar panels,0.0,1,0
+spoiler,0.0,0,18
+spoilers,0.0,0,1
+steering wheel,0.0,6,0
+sticker,0.0,1,0
+sticker on windshield,0.0,1,0
+stretcher,0.0,1,0
+striped design,0.0,1,0
+stripes,0.0,1,0
+sunroof,0.0,5,0
+suspension,0.0,3,0
+suspension system,0.0,1,0
+tail light,-0.0034403669724769603,4,3
+tail lights,-0.0007747933884296732,32,32
+tailgate,-0.00190839694656475,20,1
+taillight,-0.0016694490818029983,5,1
+taillights,-0.0035419126328215533,15,2
+tall body,0.0,2,0
+tall doors,0.0,3,0
+tall front bumper,0.0,1,0
+tall front windows,0.0,1,0
+tall rear bumper,0.0,1,0
+tall rear lights,0.0,1,0
+tall rear window,0.0,1,0
+tall rear windows,0.0,1,0
+tall rearview mirror,0.0,2,0
+tall rearview mirrors,0.0,1,0
+tall roof,0.0,3,0
+tall roof rack,0.0,6,0
+tall roofline,0.0,2,0
+tall side mirrors,0.0,1,0
+tall tires,0.0,5,0
+tall wheels,0.0,3,0
+tall windows,0.0,18,0
+"tall, narrow front grille",0.0,0,1
+taxi light,0.0,0,1
+taxi light on top,0.0,0,1
+taxi logo,0.0,1,0
+taxi roof,0.0,1,0
+taxi sign,0.0,97,0
+taxi sign on roof,0.0,6,0
+taxi sign on side,0.0,0,1
+taxi sign on top,0.0,2,0
+tinted rear window,0.0,0,3
+tinted rear windows,0.0,0,17
+tinted windows,-0.0062893081761006275,25,49
+tire,0.16697168965908948,111,61
+tire cover,0.0,0,9
+tire on roof,0.0,0,1
+tire type: steel,0.0,0,1
+tire visible,0.0,1,0
+tire visible on rear side,0.0,1,0
+tire visible on the rear side,0.0,1,0
+tires,0.011909780775716694,36,43
+top roof rack,0.0,1,0
+top vent,0.0,1,0
+tow arm,0.0,2,0
+tow bar,-0.0010010010010010895,1,1
+tow hitch,-0.003792103502118893,2,34
+tow hook,0.0,1,0
+tow hooks,0.0,3,0
+tow trailer,0.0,2,0
+tow truck,0.0,1,0
+tow truck bed,0.0,1,0
+tow truck logo,0.0,1,0
+towing light,0.0,1,0
+truck bed,0.0,2,0
+twin exhaust pipes,0.0,0,1
+twin exhausts,0.0,0,1
+twin rear wheels,0.0,0,1
+twin- or three- door body style,0.0,0,1
+two doors,0.0,0,13
+two front and two rear wheels,0.0,0,1
+two headlights,0.0,0,9
+two rear lights,0.0,0,7
+two rearview mirrors,0.0,0,1
+two side mirrors,0.0,0,2
+two taillights,0.0,0,1
+two wheels,0.0,0,6
+wheel,0.0,0,2
+wheels,-0.005727533069684876,56,3
+window,0.15228113440197277,12,1
+window with logo,0.0,1,0
+windows,-0.003935426873343362,98,2
+windscreen,0.0,0,15
+windscreens,0.0,3,0
+windsheild,0.0,6,0
+windsheild wiper,0.0,1,0
+windshield,-0.012145748987854033,42,7
+windshield wiper,0.0,1,0
+windshield wipers,-0.0037559901567154608,29,2
+wiper,0.0,4,0
+wiper arms,0.0,1,0
+wiper blades,0.0,1,0
+wipers,0.0,25,0
+wooden items in back,0.0,1,0
+worn roof,0.0,1,0
+worn tires,0.0,1,0
+w横大洋下线东洋,0.0,1,0
+yellow emergency lights,0.0,1,0
+yellow license plate,0.0,1,0
+yellow roof,0.0,1,0
+神,0.0,1,0

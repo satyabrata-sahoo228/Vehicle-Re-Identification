@@ -1,0 +1,15 @@
+{
+    "image": "0042_c010_00086390_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "blue",
+        "visible_features": [
+            "rear window",
+            "rear lights"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

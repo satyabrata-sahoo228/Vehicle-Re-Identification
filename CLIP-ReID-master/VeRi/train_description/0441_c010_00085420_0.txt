@@ -1,0 +1,1 @@
+This is an image of vehicleID 441 in cameraID c010 of colorID gray and typeID mpv.

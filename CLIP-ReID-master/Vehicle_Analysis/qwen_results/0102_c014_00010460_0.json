@@ -1,0 +1,20 @@
+{
+    "image": "0102_c014_00010460_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "gray",
+        "visible_features": [
+            "open cargo bed",
+            "red roof",
+            "license plate",
+            "tail lights",
+            "side mirrors"
+        ],
+        "viewpoint": "front-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

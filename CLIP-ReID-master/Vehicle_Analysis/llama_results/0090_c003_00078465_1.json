@@ -1,0 +1,17 @@
+{
+    "image": "0090_c003_00078465_1.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "black",
+        "visible_features": [
+            "bed",
+            "four doors",
+            "front grille",
+            "headlights"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

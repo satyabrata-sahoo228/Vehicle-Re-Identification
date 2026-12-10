@@ -1,0 +1,20 @@
+{
+    "image": "0035_c010_00001260_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "red",
+        "visible_features": [
+            "rearview mirror",
+            "taillight",
+            "license plate",
+            "rear windshield wiper",
+            "rear bumper"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

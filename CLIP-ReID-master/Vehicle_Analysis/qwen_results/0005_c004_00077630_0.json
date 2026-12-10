@@ -1,0 +1,21 @@
+{
+    "image": "0005_c004_00077630_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "orange",
+        "visible_features": [
+            "4 doors",
+            "4 wheels",
+            "hood",
+            "windows",
+            "front bumper",
+            "rear bumper"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

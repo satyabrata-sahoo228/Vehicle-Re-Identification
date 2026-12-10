@@ -1,0 +1,18 @@
+{
+    "image": "0009_c001_00067390_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "off-road vehicle",
+        "primary_color": "dark blue",
+        "visible_features": [
+            "tire",
+            "side mirror",
+            "rear window",
+            "headlight",
+            "tail light"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "image": "0066_c001_00060030_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "windows",
+            "passengers",
+            "front windshield",
+            "rear lights",
+            "side mirrors",
+            "number plate"
+        ],
+        "viewpoint": "front-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

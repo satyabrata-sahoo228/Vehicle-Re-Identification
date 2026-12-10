@@ -1,0 +1,19 @@
+{
+    "image": "0089_c007_00058950_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "blue",
+        "visible_features": [
+            "window",
+            "door handle",
+            "license plate",
+            "tire"
+        ],
+        "viewpoint": "front-side",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

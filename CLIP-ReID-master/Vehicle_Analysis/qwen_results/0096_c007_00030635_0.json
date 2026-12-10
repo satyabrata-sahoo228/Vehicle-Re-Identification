@@ -1,0 +1,19 @@
+{
+    "image": "0096_c007_00030635_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "police vehicle",
+        "primary_color": "black",
+        "visible_features": [
+            "hood",
+            "front bumper",
+            "side mirrors",
+            "tire"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

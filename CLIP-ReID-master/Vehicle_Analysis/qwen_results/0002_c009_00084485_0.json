@@ -1,0 +1,20 @@
+{
+    "image": "0002_c009_00084485_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "yellow",
+        "visible_features": [
+            "front windshield",
+            "side windows",
+            "rear window",
+            "doors",
+            "hood"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "moderate",
+        "uncertainties": [
+            "uncertain observation of the vehicle's make and model"
+        ]
+    }
+}

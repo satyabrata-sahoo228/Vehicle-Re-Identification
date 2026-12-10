@@ -1,0 +1,21 @@
+{
+    "image": "0006_c017_00023835_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "orange",
+        "visible_features": [
+            "rearview mirror",
+            "hood",
+            "rear lights",
+            "roof rack",
+            "side mirrors",
+            "wheels"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

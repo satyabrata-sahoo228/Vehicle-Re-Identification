@@ -1,0 +1,1 @@
+This is an image of vehicleID 282 in cameraID c010 of colorID blue and typeID bus.

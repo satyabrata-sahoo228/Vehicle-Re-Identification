@@ -1,0 +1,17 @@
+{
+    "image": "0102_c013_00008660_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "dark blue",
+        "visible_features": [
+            "front grille",
+            "headlights",
+            "side mirrors",
+            "rear window"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

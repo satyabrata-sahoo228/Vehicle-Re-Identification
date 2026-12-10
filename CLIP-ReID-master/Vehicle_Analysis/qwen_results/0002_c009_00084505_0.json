@@ -1,0 +1,18 @@
+{
+    "image": "0002_c009_00084505_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "yellow",
+        "visible_features": [
+            "windows",
+            "doors",
+            "roof"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

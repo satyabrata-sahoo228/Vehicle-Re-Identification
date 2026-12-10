@@ -1,0 +1,19 @@
+{
+    "image": "0005_c003_00077690_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "orange",
+        "visible_features": [
+            "rear window",
+            "tail lights",
+            "license plate",
+            "side mirrors"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "moderate",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

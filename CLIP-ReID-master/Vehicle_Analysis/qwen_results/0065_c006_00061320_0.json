@@ -1,0 +1,19 @@
+{
+    "image": "0065_c006_00061320_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "rear license plate",
+            "red taillights",
+            "wheels",
+            "roof-mounted equipment"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

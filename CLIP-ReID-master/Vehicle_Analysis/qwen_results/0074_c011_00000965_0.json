@@ -1,0 +1,18 @@
+{
+    "image": "0074_c011_00000965_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "silver",
+        "visible_features": [
+            "front windshield",
+            "side windows",
+            "rear window"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "moderate",
+        "uncertainties": [
+            "uncertain observation of the vehicle's make and model"
+        ]
+    }
+}

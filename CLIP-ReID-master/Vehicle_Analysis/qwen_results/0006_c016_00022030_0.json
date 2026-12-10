@@ -1,0 +1,18 @@
+{
+    "image": "0006_c016_00022030_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "orange",
+        "visible_features": [
+            "rearview mirror",
+            "taillights",
+            "license plate"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

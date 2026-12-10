@@ -1,0 +1,18 @@
+{
+    "image": "0065_c002_00062995_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "public transportation",
+        "primary_color": "green",
+        "visible_features": [
+            "front windshield",
+            "side windows",
+            "number plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

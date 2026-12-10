@@ -1,0 +1,24 @@
+{
+    "image": "0065_c011_00061315_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "rear view",
+            "tail lights",
+            "license plate",
+            "tire",
+            "wheels",
+            "rear windshield wipers",
+            "rearview mirror",
+            "tow bar",
+            "advertising banner"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

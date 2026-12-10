@@ -1,0 +1,17 @@
+{
+    "image": "0065_c011_00061325_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "bus number 27",
+            "bus route 50"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the bus model"
+        ]
+    }
+}

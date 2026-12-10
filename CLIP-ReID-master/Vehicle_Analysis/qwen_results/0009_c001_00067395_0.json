@@ -1,0 +1,17 @@
+{
+    "image": "0009_c001_00067395_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "black",
+        "visible_features": [
+            "roof rack",
+            "tire"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

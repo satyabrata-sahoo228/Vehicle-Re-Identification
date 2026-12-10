@@ -1,0 +1,25 @@
+{
+    "image": "0065_c015_00067315_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "bus",
+        "primary_color": "green",
+        "visible_features": [
+            "windshield",
+            "front windshield wipers",
+            "front license plate",
+            "front bumper",
+            "front headlights",
+            "front grill",
+            "side mirrors",
+            "side windows",
+            "top vent",
+            "top roof rack"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

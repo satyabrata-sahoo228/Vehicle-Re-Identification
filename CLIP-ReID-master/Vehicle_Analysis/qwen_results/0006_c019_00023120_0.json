@@ -1,0 +1,19 @@
+{
+    "image": "0006_c019_00023120_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "Red",
+        "visible_features": [
+            "rear window",
+            "rear bumper",
+            "side mirrors",
+            "roof rack"
+        ],
+        "viewpoint": "rear-side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

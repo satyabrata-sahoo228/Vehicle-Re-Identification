@@ -1,0 +1,18 @@
+{
+    "image": "0038_c013_00001650_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "red",
+        "visible_features": [
+            "front grille",
+            "headlights",
+            "windscreen",
+            "side mirrors",
+            "front bumper"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

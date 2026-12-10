@@ -1,0 +1,21 @@
+{
+    "image": "0009_c013_00067855_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "black",
+        "visible_features": [
+            "hood",
+            "front windshield",
+            "grille",
+            "headlights",
+            "rearview mirror",
+            "roof rack"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the vehicle model"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "image": "0074_c010_00001200_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "truck",
+        "primary_color": "white",
+        "visible_features": [
+            "license plate",
+            "rear lights",
+            "cargo area"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

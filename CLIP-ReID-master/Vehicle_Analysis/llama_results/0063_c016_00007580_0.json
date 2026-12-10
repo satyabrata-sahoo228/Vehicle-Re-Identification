@@ -1,0 +1,15 @@
+{
+    "image": "0063_c016_00007580_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "dark gray",
+        "visible_features": [
+            "rear spoiler",
+            "tinted windows"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

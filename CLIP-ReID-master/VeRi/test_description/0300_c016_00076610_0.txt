@@ -1,0 +1,1 @@
+This is an image of vehicleID 300 in cameraID c016 of colorID white and typeID hatchback.

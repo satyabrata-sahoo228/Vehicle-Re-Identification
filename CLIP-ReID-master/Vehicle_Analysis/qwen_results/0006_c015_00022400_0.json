@@ -1,0 +1,22 @@
+{
+    "image": "0006_c015_00022400_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "SUV",
+        "primary_color": "Orange",
+        "visible_features": [
+            "4 doors",
+            "5 windows",
+            "Tall roof",
+            "Rear wiper",
+            "Front grille",
+            "Rear lights",
+            "Rear bumper"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

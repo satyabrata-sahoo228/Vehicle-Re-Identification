@@ -1,0 +1,16 @@
+{
+    "image": "0096_c005_00030570_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "white",
+        "visible_features": [
+            "rear window",
+            "side mirrors",
+            "rear license plate"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "image": "0102_c017_00006970_1.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "pickup truck",
+        "primary_color": "black",
+        "visible_features": [
+            "hood",
+            "doors",
+            "windows",
+            "tires",
+            "front bumper",
+            "rear bumper"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

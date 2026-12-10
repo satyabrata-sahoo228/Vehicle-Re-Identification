@@ -1,0 +1,21 @@
+{
+    "image": "0006_c015_00024735_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "orange",
+        "visible_features": [
+            "front windshield",
+            "front bumper",
+            "headlights",
+            "side mirrors",
+            "steering wheel",
+            "license plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

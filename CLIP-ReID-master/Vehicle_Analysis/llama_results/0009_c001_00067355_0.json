@@ -1,0 +1,16 @@
+{
+    "image": "0009_c001_00067355_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "black",
+        "visible_features": [
+            "tinted windows",
+            "side mirrors",
+            "front and rear lights"
+        ],
+        "viewpoint": "top",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "image": "0005_c006_00076890_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "orange",
+        "visible_features": [
+            "headlights",
+            "rearview mirror",
+            "hood"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "moderate",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

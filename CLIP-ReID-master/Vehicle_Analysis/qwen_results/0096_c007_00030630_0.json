@@ -1,0 +1,18 @@
+{
+    "image": "0096_c007_00030630_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "tow truck",
+        "primary_color": "black",
+        "visible_features": [
+            "tow hooks",
+            "tow trailer",
+            "tow truck bed"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

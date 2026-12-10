@@ -1,0 +1,18 @@
+{
+    "image": "0101_c017_00044780_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "white",
+        "visible_features": [
+            "front license plate",
+            "rear window",
+            "side mirrors",
+            "front bumper",
+            "rear bumper"
+        ],
+        "viewpoint": "rear",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

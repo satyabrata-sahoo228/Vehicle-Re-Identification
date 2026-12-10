@@ -1,0 +1,19 @@
+{
+    "image": "0101_c015_00045605_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "sedan",
+        "primary_color": "silver",
+        "visible_features": [
+            "hood",
+            "front bumper",
+            "side mirrors",
+            "windows"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "image": "0009_c015_00089425_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "Sedan",
+        "primary_color": "Gray",
+        "visible_features": [
+            "Tinted windows",
+            "License plate visible"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

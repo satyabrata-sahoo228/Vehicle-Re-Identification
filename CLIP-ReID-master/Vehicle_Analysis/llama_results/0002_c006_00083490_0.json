@@ -1,0 +1,15 @@
+{
+    "image": "0002_c006_00083490_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "white",
+        "visible_features": [
+            "front license plate",
+            "headlights"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "image": "0074_c002_00000440_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "silver",
+        "visible_features": [
+            "license plate",
+            "side mirrors",
+            "roof rack"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

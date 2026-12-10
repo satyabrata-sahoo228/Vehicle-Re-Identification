@@ -1,0 +1,5 @@
+attribute,paired_images,cohens_kappa
+vehicle_type,1000,0.23301905226651232
+primary_color,1000,0.6867527389055393
+viewpoint,1000,0.33926875015224234
+image_quality_or_occlusion,1000,0.02958616052325924

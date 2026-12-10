@@ -1,0 +1,17 @@
+{
+    "image": "0061_c004_00083700_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "ambulance",
+        "primary_color": "white",
+        "visible_features": [
+            "ambulance markings",
+            "sirens"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

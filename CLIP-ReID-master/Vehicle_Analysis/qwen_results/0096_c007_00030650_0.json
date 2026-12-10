@@ -1,0 +1,21 @@
+{
+    "image": "0096_c007_00030650_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "police vehicle",
+        "primary_color": "black",
+        "visible_features": [
+            "tire",
+            "brake light",
+            "license plate",
+            "hood",
+            "rear window",
+            "side mirrors"
+        ],
+        "viewpoint": "front-side",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

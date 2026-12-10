@@ -1,0 +1,21 @@
+{
+    "image": "0002_c007_00085075_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "compact car",
+        "primary_color": "yellow",
+        "visible_features": [
+            "front windshield",
+            "side windows",
+            "doors",
+            "front bumper",
+            "rear bumper",
+            "tire"
+        ],
+        "viewpoint": "side",
+        "image_quality_or_occlusion": "poor",
+        "uncertainties": [
+            "uncertain observation"
+        ]
+    }
+}

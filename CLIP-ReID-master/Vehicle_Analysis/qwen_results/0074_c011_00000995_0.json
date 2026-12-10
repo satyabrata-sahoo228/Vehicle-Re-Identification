@@ -1,0 +1,18 @@
+{
+    "image": "0074_c011_00000995_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "van",
+        "primary_color": "silver",
+        "visible_features": [
+            "front windshield",
+            "side mirrors",
+            "hood"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the vehicle's make and model"
+        ]
+    }
+}

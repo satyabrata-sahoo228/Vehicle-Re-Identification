@@ -1,0 +1,16 @@
+{
+    "image": "0006_c015_00024715_0.jpg",
+    "model": "llama3.2-vision:latest",
+    "analysis": {
+        "vehicle_type": "car",
+        "primary_color": "brown",
+        "visible_features": [
+            "front grille",
+            "headlights",
+            "front bumper"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": []
+    }
+}

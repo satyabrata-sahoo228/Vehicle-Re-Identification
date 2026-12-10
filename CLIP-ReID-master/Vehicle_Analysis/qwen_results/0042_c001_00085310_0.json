@@ -1,0 +1,20 @@
+{
+    "image": "0042_c001_00085310_0.jpg",
+    "model": "qwen2.5vl:3b",
+    "analysis": {
+        "vehicle_type": "minivan",
+        "primary_color": "blue",
+        "visible_features": [
+            "front headlights",
+            "front grille",
+            "side mirrors",
+            "rearview mirror",
+            "license plate"
+        ],
+        "viewpoint": "front",
+        "image_quality_or_occlusion": "good",
+        "uncertainties": [
+            "uncertain observation of the driver's face"
+        ]
+    }
+}
