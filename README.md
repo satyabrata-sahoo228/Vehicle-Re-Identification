@@ -39,8 +39,8 @@ The framework is based on the CLIP-ReID research approach. It uses image and tex
 
 The diagram below illustrates the CLIP, prompt-learning (CoOp), and CLIP-ReID stages. It is a conceptual overview of the method, not a runtime screenshot.
 
-<!-- Add the supplied framework figure at docs/clip-reid-framework.webp (or update this path to its actual location). -->
-![CLIP-ReID framework: CLIP, CoOp and CLIP-ReID](docs/clip-reid-framework.webp)
+<!-- Architecture diagram stored in the repository at docs/clip-reid-framework.svg. -->
+![CLIP-ReID framework: CLIP, CoOp and CLIP-ReID](docs/clip-reid-framework.svg)
 
 ## Features
 
